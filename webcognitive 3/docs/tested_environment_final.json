@@ -1,0 +1,21 @@
+{
+  "python": "3.12",
+  "platform": "Linux CPU",
+  "packages": {
+    "fastapi": "0.143.0",
+    "uvicorn": "0.54.0",
+    "chromadb": "1.5.9",
+    "httpx": "0.28.1",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.48.3",
+    "tokenizers": "0.21.4",
+    "huggingface-hub": "0.34.4",
+    "torch": "2.6.0+cpu",
+    "numpy": "2.3.5",
+    "llama-cpp-python": "0.3.36",
+    "playwright": "1.51.0",
+    "pytest": "9.1.1"
+  },
+  "validation_llm": "Qwen2.5-1.5B-Instruct GGUF Q4_K_M",
+  "note": "Le profil macOS Intel et le transport réel Ollama ne sont pas exécutés ici ; le contrat HTTP Ollama est testé avec un transport contrôlé."
+}

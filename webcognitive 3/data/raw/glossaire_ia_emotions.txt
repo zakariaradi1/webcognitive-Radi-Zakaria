@@ -1,0 +1,37 @@
+GLOSSAIRE — IA ET ÉMOTIONS
+
+Informatique affective (affective computing)
+Domaine de l'informatique qui s'intéresse aux calculs liés aux émotions, qui en proviennent ou qui les influencent. Il se divise en trois volets : l'affichage, la reconnaissance et la synthèse des émotions. Le domaine a été fondé par Rosalind Picard (MIT), dont le livre Affective Computing date de 1997.
+
+Reconnaissance des émotions
+Selon l'article 3(39) de l'AI Act, système d'IA destiné à identifier ou inférer les émotions ou les intentions de personnes physiques à partir de leurs données biométriques (visage, voix, signaux physiologiques).
+
+Inférence des émotions
+Action de déduire l'état émotionnel d'une personne. L'article 5(1)(f) de l'AI Act interdit cette inférence sur le lieu de travail et dans les établissements d'enseignement, sauf pour des raisons médicales ou de sécurité.
+
+Agent conversationnel (chatbot)
+Système numérique capable de dialoguer avec un humain par la voix ou par écrit. Le CNPEN en a étudié les enjeux éthiques dans son avis n°3 de 2021.
+
+Compagnon virtuel (compagnon IA)
+Agent conversationnel conçu pour simuler une relation humaine durable, amicale ou amoureuse (exemples : Replika, Character.AI, Nomi.AI). À distinguer des assistants généralistes.
+
+Empathie artificielle
+Capacité apparente d'un système à comprendre et à répondre aux émotions d'un utilisateur. La machine ne ressent rien : elle simule une réaction adaptée.
+
+Effet ELIZA
+Tendance des utilisateurs à attribuer de la compréhension et des émotions à un programme conversationnel, alors qu'il ne fait que manipuler du texte. Le nom vient du programme ELIZA, un des premiers agents conversationnels.
+
+Prosodie vocale
+Variations de rythme, de hauteur et d'intensité de la voix, utilisées pour détecter des émotions dans la parole.
+
+Données biométriques
+Données personnelles issues d'un traitement technique lié aux caractéristiques physiques ou comportementales d'une personne. Elles sont au cœur de la définition juridique de la reconnaissance des émotions.
+
+Système d'IA à haut risque
+Catégorie de l'AI Act soumise à des exigences renforcées. Les systèmes de reconnaissance des émotions non interdits y sont en principe classés (article 6 et annexe III).
+
+CNPEN
+Comité national pilote d'éthique du numérique, créé en décembre 2019 sous l'égide du Comité consultatif national d'éthique (CCNE).
+
+Manipulation émotionnelle
+Utilisation de signaux émotionnels par un système pour influencer le comportement d'un utilisateur, par exemple pour le retenir dans une application.

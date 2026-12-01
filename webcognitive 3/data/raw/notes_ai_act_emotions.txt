@@ -1,0 +1,25 @@
+NOTES — L'AI ACT ET LA RECONNAISSANCE DES ÉMOTIONS
+
+Règlement (UE) 2024/1689.
+
+Interdit (article 5, paragraphe 1, point f) :
+mise sur le marché, mise en service ou utilisation d'un système d'IA destiné à déterminer l'état émotionnel de personnes physiques sur le lieu de travail ou dans les établissements d'enseignement.
+
+Exceptions : raisons médicales ou de sécurité.
+Exemple d'usage permis : détection de la fatigue chez des conducteurs ou dans des industries à risque.
+
+Justification (considérant 44) : les bases scientifiques de l'identification des émotions sont fragiles, et l'expression des émotions varie selon les cultures, les situations et les individus.
+
+Définition (article 3, point 39) : identifier ou inférer des émotions ou des intentions à partir de données biométriques.
+
+Hors travail et enseignement : ces systèmes ne sont pas interdits mais classés à haut risque (article 6, paragraphe 2, et annexe III, point 1 c).
+
+Point débattu 1 : l'interdiction porte sur l'inférence des émotions. L'inférence des intentions semble exclue de l'interdiction, alors que la définition générale la couvre.
+
+Point débattu 2 : l'article 6, paragraphe 3, permet d'écarter la qualification de haut risque si le système ne présente pas de risque important pour la santé, la sécurité ou les droits fondamentaux.
+
+Point débattu 3 : la formation professionnelle est-elle un « enseignement » ? Au sens strict, les structures titulaires d'un numéro UAI (dont les CFA) seraient concernées.
+
+Sanctions : jusqu'à 35 millions d'euros ou 7 % du chiffre d'affaires mondial pour les pratiques interdites.
+
+Calendrier : interdictions applicables depuis le 2 février 2025.

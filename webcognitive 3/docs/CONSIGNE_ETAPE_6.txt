@@ -1,0 +1,56 @@
+
+
+
+
+Fiche pédagogique — Étape 6 / 8 Projet : WebCognitive Engine 
+
+Développement du Front-end (Interface Web) 
+
+
+
+
+Objectifs et contexte général 
+
+Cette sixième étape matérialise la concrétisation visuelle et interactive du projet. L'objectif est de concevoir et développer une interface web front-end ergonomique permettant à un utilisateur final de dialoguer en temps réel avec le moteur RAG développé précédemment, tout en garantissant une transparence totale sur l'origine des informations restituées. 
+
+
+
+
+
+
+
+Activités à mener et exemples 
+
+La première activité consiste à concevoir l'architecture de l'interface utilisateur, en choisissant un cadre technologique adapté et léger (comme un framework de prototypage rapide en Python ou un développement web classique). L'ergonomie doit être pensée pour s'articuler autour d'une zone de dialogue principale. Par exemple, l'utilisateur dispose d'un champ de saisie textuel pour poser sa question sur la thématique choisie et obtient une réponse générée par le LLM local sous forme de flux de discussion interactif. 
+
+
+
+
+La seconde activité porte sur la connexion asynchrone entre le front-end et le back-end de l'application. L'interface doit interroger les routes de l'API REST créées lors des étapes précédentes via des requêtes HTTP. De plus, pour garantir la fiabilité de l'application, un soin particulier est apporté à la traçabilité : sous chaque réponse générée par l'IA, l'interface doit afficher de manière transparente les sources documentaires exactes qui ont été mobilisées (par exemple, en affichant explicitement le nom du fichier PDF source et le numéro de page d'où provient le extrait cité). 
+
+
+
+
+Technologies et outils libres mobilisés 
+
+Le développement s'appuie sur des solutions libres et orientées productivité. Pour un prototypage rapide et 100% en Python, l'utilisation de bibliothèques open-source comme Streamlit ou Ggradio est privilégiée. Pour les projets nécessitant une approche web plus traditionnelle, l'utilisation de frameworks front-end légers combinés au HTML5, CSS3 et à des requêtes asynchrones en JavaScript est mise en œuvre, garantissant l'indépendance totale vis-à-vis de services payants. 
+
+
+
+
+Compétences validées 
+
+Au terme de cette étape, les compétences validées concernent le développement web et l'ergonomie UI-UX, la consommation et l'intégration d'API REST asynchrones au sein d'une interface utilisateur, ainsi que la conception d'applications transparentes axées sur la traçabilité des données. 
+
+
+
+
+Ouverture vers l'étape suivante 
+
+Une fois l'interface de chat sémantique fonctionnelle et connectée, le projet s'oriente vers l'analyse visuelle et globale du corpus. L'étape suivante consistera à concevoir et intégrer un module de dataviz pour restituer des indicateurs statistiques et des graphiques sur les documents manipulés. 
+
+
+
+
+
+-------------------------------------------------------------------------------- 

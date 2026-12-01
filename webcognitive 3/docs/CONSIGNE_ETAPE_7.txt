@@ -1,0 +1,12 @@
+Source : mail de Nasreddine Bouhaï, 12 octobre 2026 à 17h00 (heure de Paris).
+Objet : M2THYP 2026/2027 : Projet « WebCognitive Engine » - ETAPE 7 / Module de Dataviz et Analyse Exploratoire.
+Lien : https://mail.google.com/mail/u/0/#all/1a130a117254ac17
+
+Synthèse de la consigne :
+- Analyser statistiquement le corpus documentaire et la base vectorielle.
+- Produire des indicateurs liés au thème : formats, fréquence des mots-clés dans les fichiers, distribution de la taille des segments.
+- Intégrer les graphiques interactifs dans l’interface de l’étape 6.
+- Proposer une vue analytique complémentaire du mode conversationnel.
+- Privilégier Plotly ou Matplotlib en Python, avec une exécution locale et des outils libres.
+
+Ce fichier résume la consigne ; il ne reproduit pas l’intégralité du fil de mails.

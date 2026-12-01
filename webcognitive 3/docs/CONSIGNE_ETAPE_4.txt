@@ -1,0 +1,21 @@
+Fiche pédagogique — Étape 4 / 8 Projet : WebCognitive Engine 
+Base de Données Vectorielle et API d'Indexation 
+
+Objectifs et contexte général 
+Cette quatrième étape aborde la persistance des données vectorielles et la structuration de la couche d'administration back-end. L'objectif est de stocker durablement les représentations mathématiques calculées lors de l'étape précédente au sein d'une base de données adaptée, puis de concevoir une API REST permettant d'automatiser l'indexation de l'ensemble du corpus documentaire de manière logicielle. 
+
+Activités à mener et exemples 
+La première activité consiste à installer, configurer et initialiser une base de données vectorielle locale (telle que ChromaDB ou FAISS). Il s'agit de structurer l'espace de stockage pour y intégrer non seulement les listes de nombres (les vecteurs), mais également les textes originaux correspondants et leurs métadonnées associées. Par exemple, pour chaque segment de texte vectorisé, la base doit enregistrer de manière liée le nom du fichier source d'origine, le numéro de page et l'identifiant unique du morceau, afin de garantir une traçabilité totale lors des recherches futures. 
+
+La seconde activité porte sur le développement de la couche back-end sous forme d'API REST en Python (en utilisant par exemple le framework FastAPI). Il s'agit de concevoir des endpoints dédiés, comme une route /index qui automatise l'ensemble du pipeline : lecture des fichiers nettoyés, découpage, vectorisation, et enregistrement en lot dans la base de données vectorielle. Par exemple, l'envoi d'une requête HTTP vers cette route déclenche l'indexation complète du répertoire contenant les documents de la thématique choisie, renvoyant un rapport de confirmation au format JSON dès que l'opération est achevée. 
+
+Technologies et outils libres mobilisés 
+Le développement repose sur des solutions open-source et des frameworks légers. La persistance vectorielle est assurée par des bases de données orientées vecteurs et exécutables en local comme ChromaDB ou FAISS . Le développement de l'API web s'appuie sur le framework Python FastAPI , reconnu pour sa rapidité, sa simplicité de configuration et sa génération automatique de documentation interactive via Swagger. 
+
+Compétences validées 
+Au terme de cette étape, les compétences validées concernent la manipulation de bases de données non relationnelles orientées vecteurs, la conception et le développement de services back-end sous forme d'API REST, ainsi que l'automatisation de pipelines d'ingestion logicielle. 
+
+Ouverture vers l'étape suivante 
+Une fois la base de données vectorielle alimentée et pilotée par une API d'indexation fonctionnelle, le projet s'oriente vers le cœur de l'intelligence artificielle. L'étape suivante consistera à implémenter le moteur de recherche sémantique et à coupler la base de données à un modèle linguistique (LLM) exécuté en local pour mettre en place l'architecture RAG. 
+
+-------------------------------------------------------------------------------- 

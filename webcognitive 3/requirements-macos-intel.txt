@@ -1,0 +1,5 @@
+# Profil CPU pour Python 3.11 sur Mac Intel ; validation du projet effectuée sous Linux.
+-r requirements.txt
+numpy==1.26.4
+torch==2.2.2
+onnxruntime==1.17.3

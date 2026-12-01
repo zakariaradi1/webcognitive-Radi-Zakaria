@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "documents": 31,
+  "chunks": 7524,
+  "vector_shape": [
+    7524,
+    384
+  ],
+  "checks": [
+    "Empreintes des sources",
+    "Offsets des unités",
+    "Identifiants et offsets des segments",
+    "Extraits des questions",
+    "Alignement et dimensions des vecteurs",
+    "Valeurs finies et normes unitaires",
+    "Empreinte des vecteurs"
+  ]
+}

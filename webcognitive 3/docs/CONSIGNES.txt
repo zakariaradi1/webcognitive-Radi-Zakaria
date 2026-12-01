@@ -1,0 +1,209 @@
+Fiche pédagogique explicative - Étape 1 / 8 Projet : WebCognitive
+Cadrage, Corpus et Stratégie d'Ingestion
+
+Objectifs et contexte général
+Cette première étape pose les fondations du projet. Il s'agit de définir le périmètre fonctionnel de l'application et de constituer un corpus documentaire personnel, hétérogène et cohérent, ancré obligatoirement autour d'une thématique unique et clairement délimitée. Cette phase initiale englobe également l'initialisation de l'environnement de travail et du versioning du code, indispensables à toute démarche d'ingénierie logicielle rigoureuse.
+
+Activités à mener et exemples
+La constitution du corpus consiste à rassembler entre 30 et 50 documents textuels aux formats variés (fichiers PDF, pages HTML, documents Word .docx, fichiers texte brut .txt), impérativement réunis autour d'un thème unique et unifié, et non d'un mélange de sujets hétéroclites. Pour garantir la cohérence sémantique indispensable au futur moteur de recherche, il est exigé d'écarter tout assemblage aléatoire de documents sans lien thématique.
+
+À titre d'exemples, plusieurs thématiques simples à constituer et riches en sources ouvertes sont recommandées :
+* La transition énergétique et le climat : Un corpus composé de rapports d'agences publiques (au format PDF), d'articles de vulgarisation scientifique (au format HTML) et de notes de synthèse sur l'éolien ou le solaire (au format Word).
+* L'histoire de l'internet et des réseaux : Un ensemble de documents regroupant des spécifications techniques historiques, des articles académiques sur l'évolution du protocole IP et des biographies de figures pionnières de l'informatique.
+* La législation de la protection des données (RGPD) : Un ensemble textuel regroupant les textes de lois officiels, des guides de conformité pour les entreprises et des cas pratiques de jurisprudence.
+Sur la base de la thématique choisie, il est demandé de procéder à une exploration visuelle des fichiers du corpus avant d'écrire la moindre ligne de code : ouvrir manuellement les documents, repérer des passages précis ou des chiffres clés (par exemple, localiser un tableau sur la production énergétique à la page 14 d'un fichier PDF), et formaliser par écrit des questions de validation dont la réponse se trouve explicitement dans ces fichiers. Par exemple, il s'agit de formuler par écrit une question cible telle que : "Quel est le volume de gigawatts prévu pour le solaire photovoltaïque selon le document officiel ?". Cette démarche d'audit en amont permet de s'assurer que le contenu des documents est riche et exploitable, afin d'éviter de s'engager avec un corpus inadapté.
+
+L'environnement de développement est configuré par l'initialisation d'un dépôt Git et la mise en place d'une arborescence propre, séparant le dossier des sources brutes de celui du code à venir.
+
+Technologies et outils libres mobilisés
+L'ensemble de la démarche repose sur des standards ouverts et des outils entièrement libres. Le suivi des modifications et l'engagement du code s'appuient sur le système de gestion de version Git. La documentation et la structuration des métadonnées font appel à des formats textuels ouverts comme le Markdown (.md) et le JSON. Côté environnement, l'utilisation d'une configuration Python isolée via un environnement virtuel garantit la reproductibilité et la propreté du poste de travail.
+
+Compétences validées
+Au terme de cette étape, les compétences validées concernent l'analyse et la spécification fonctionnelle, à travers la capacité à délimiter un projet informatique réaliste et à rédiger un cahier des charges synthétique. S'y ajoute la maîtrise de la collecte, de l'audit et de la structuration de données thématiques et hétérogènes en amont de tout traitement informatique, tout en intégrant les bonnes pratiques du versioning de code.
+
+Ouverture vers l'étape suivante
+Une fois le corpus thématique validé et versionné, le projet s'oriente vers la phase active de traitement des données. L'étape suivante consiste à concevoir et coder le pipeline d'ingestion et de parsing, afin d'automatiser par le code l'extraction et le nettoyage du texte brut à travers l'ensemble des formats de fichiers collectés.
+
+-------------------------------------------------------------------------------- FIN
+
+> Bonjour à toutes et à tous,
+> 
+> On a commencé la semaine dernière à introduire le cours de lundi 12h00-15h00.
+> 
+> Voici ci-après, une présentation sommaire de ce que vous allez travailler dans le cadre de cours (Techniques Informatiques et Web)
+> 
+> Je vous laisse découvrir.  Vous recevrez  les consignes et les détails de chaque étapes  au fur et à mesure,  attention : vous ne devez pas allez trop vite dans la construction de la solution, vous devez respecter certaines consignes et exigences, je vous recommande faire et suivre les étapes pour laisser aussi le temps aux autres projets  qui sont aussi exigeants en temps et en efforts de recherche et de veille technologique, de conception et développement...
+> 
+> Bon courage,
+> 
+------------------------------------------------------------------------------------------------------------------------------------
+Projet commun :  WebCognitive Engine
+Du Corpus Multi-Formats au Moteur de Recherche Sémantique & Analytique
+Enjeux et Défis
+À l'ère de l'Intelligence Artificielle Générative, la recherche d'information a complètement changé : on ne cherche plus des mots-clés exacts, on cherche du sens.
+Durant ce projet, chaque étudiant va concevoir, développer et déployer en autonomie sa propre application web intelligente, capable de transformer un ensemble de documents hétérogènes (PDF, HTML, Word, TXT) en un assistant conversationnel expert et interactif, le tout 100% en local et en solutions libres (sans dépendance à des services cloud payants).
+Ce que vous allez construire (L'Architecture) :
+1. Un pipeline d'ingestion et de nettoyage pour automatiser la lecture et la normalisation de tes documents.
+2. Un système de vectorisation sémantique (via embeddings et chunking) pour traduire le texte en données mathématiques exploitables.
+3. Une base de données vectorielle et un Back-end sur-mesure (API REST avec FastAPI) pour automatiser l'indexation et la recherche.
+4. Une IA locale intégrée (via RAG - Retrieval-Augmented Generation) pour interroger ton corpus en langage naturel sans hallucination, avec traçabilité des sources.
+5. Un Front-end web moderne doté d'un module de Dataviz pour interagir en direct avec ton moteur et visualiser les analyses de ton corpus.
+Le Format du Projet
+* Travail 100% individuel : Tu choisis ton propre corpus thématique (20 à 50 documents) et tu mènes ton application de A à Z.
+* Durée : 8 semaines de progression, jalonné par étapes (de l'ingestion brute jusqu'au dashboard final et la soutenance), la dernière semaine sera consacrée à la validation finale, possible de valider dès la 9ème séance.
+* Stack technologique libre : Python, Hugging Face, ChromaDB/FAISS, FastAPI, Ollama (LLM local), Streamlit/Gradio ou web front-end, et outils de Dataviz open-source.
+Compétences clés validées à la fin :
+* Développement Back-end et création d'API REST.
+* Manipulation de bases de données non relationnelles (vectorielles).
+* Intégration de modèles d'IA et de Deep Learning en local (NLP, embeddings, RAG).
+* Conception d'interfaces web interactives et de tableaux de bord de visualisation de données.
+* Maîtrise de l'écosystème open-source et des bonnes pratiques de code (Git).
+
+
+
+
+
+
+Fiche pédagogique — Étape 5 / 8  Projet : WebCognitive Engine
+Moteur de Recherche Sémantique et Pipeline RAG (Local)
+
+Objectifs et contexte général
+Cette cinquième étape constitue le cœur intelligent du projet. L'objectif est d'implémenter un moteur de recherche sémantique capable de retrouver les passages les plus pertinents d'un corpus face à une question en langage naturel, puis de coupler cette recherche à un modèle linguistique (LLM) exécuté entièrement en local pour mettre en place une architecture RAG (Retrieval-Augmented Generation) souveraine et sans hallucination superflue.
+
+Activités à mener et exemples
+La première activité consiste à développer l'algorithme de recherche par similarité au sein de la base de données vectorielle. Lorsqu'un utilisateur soumet une question (par exemple : "Quelles sont les prévisions de production pour l'énergie éolienne ?"), le système convertit cette requête en vecteur, puis calcule la similarité cosinus avec l'ensemble des segments stockés pour extraire automatiquement les $K$ morceaux de texte les plus proches (Top-K chunks).
+
+La seconde activité porte sur l'orchestration du pipeline RAG à proprement parler. Le code back-end récupère ces segments textuels pertinents et les injecte dynamiquement dans un modèle de prompt structuré à destination du LLM local. Par exemple, le prompt système est configuré ainsi : "À partir uniquement du contexte textuel fourni ci-dessous, réponds précisément à la question de l'utilisateur. Si la réponse n'y est pas, indique que tu ne sais pas". Cette contrainte stricte permet d'interroger un modèle (comme Mistral ou Llama via un outil local) en l'empêchant de générer des informations erronées ou inventées. Enfin, un nouvel endpoint API est créé pour exposer ce service de chat sémantique.
+
+Technologies et outils libres mobilisés
+L'ensemble de la brique d'intelligence artificielle repose sur des outils ouverts et locaux. L'exécution du modèle de langage s'appuie sur des solutions libres telles qu'Ollama, permettant de faire tourner des LLM open-source directement sur la machine de l'étudiant. Les calculs de similarité et la logique d'orchestration sont gérés via des scripts Python modulaires, garantissant l'absence totale de dépendance ou de coût lié à des API cloud externes.
+
+Compétences validées
+Au terme de cette étape, les compétences validées portent sur l'implémentation de la recherche d'information sémantique, la maîtrise du Prompt Engineering appliqué aux architectures RAG, ainsi que l'intégration et l'orchestration de systèmes d'IA générative locaux et souverains.
+
+Ouverture vers l'étape suivante
+Une fois le moteur RAG fonctionnel et piloté par le back-end, le projet s'oriente vers la restitution auprès de l'utilisateur final. L'étape suivante consistera à concevoir et développer l'interface web front-end pour permettre d'interagir visuellement avec l'application sous forme de chat.
+
+
+-------------------------------------------------------------------------------- FIN
+De: "nasreddine bouhai" <nasreddine.bouhai@univ-paris8.fr>
+À: "nbouhai" <nbouhai@univ-paris8.fr>
+Envoyé: Dimanche 4 Octobre 2026 10:20:51
+Objet: M2THYP 2026/2027 :   Projet "WebCognitive Engine"  - ETAPE 3 / Stratégie de Chunking et Vectorisation (Local)
+Fiche pédagogique — Étape 3 / 8  Projet : WebCognitive Engine
+Stratégie de Chunking et Vectorisation (Local)
+
+Objectifs et contexte général
+Cette troisième étape constitue le pont fondamental entre les données textuelles brutes et le traitement mathématique par l'intelligence artificielle. L'objectif est de maîtriser la granularité du texte en le découpant de manière contextuelle, puis de convertir ces segments en représentations vectorielles grâce à un modèle d'embedding exécuté entièrement en local. Cette phase permet de structurer les données pour qu'elles deviennent exploitables par une recherche sémantique, sans aucune dépendance à des services cloud payants.
+
+Activités à mener et exemples
+La première activité consiste à implémenter une stratégie de découpage textuel, appelée chunking, combinée à un mécanisme de chevauchement (overlap). Le texte normalisé de l'étape précédente est découpé en morceaux de taille contrôlée (par exemple, environ 500 caractères) tout en s'assurant que la fin d'un segment se chevauche avec le début du suivant. Par exemple, pour une phrase explicative longue sur le réseau électrique, cette technique évite de couper net le sujet et le verbe entre deux morceaux distincts, préservant ainsi la continuité logique et contextuelle.
+
+La seconde activité porte sur la vectorisation locale des segments obtenus. Il s'agit d'intégrer un modèle d'embedding open-source (tel que all-MiniLM-L6-v2 via la bibliothèque Hugging Face) pour transformer chaque segment textuel en une liste de nombres, appelée vecteur. Par exemple, un segment de texte comme "La production d'énergie solaire a augmenté de 15% en France" est transformé en une liste de 384 dimensions numériques qui traduisent son sens mathématique. Enfin, une phase de test et d'optimisation est menée pour analyser l'impact de la taille des segments sur la qualité de la représentation, en ajustant les curseurs pour éviter des morceaux trop petits qui manquent de contexte ou trop grands qui intègrent du bruit inutile.
+
+Technologies et outils libres mobilisés
+L'ensemble des traitements s'appuie sur l'écosystème Python open-source. La vectorisation est réalisée via la bibliothèque sentence-transformers et l'utilisation de modèles de Deep Learning exécutés directement sur le poste de travail local. Les manipulations numériques reposent sur des bibliothèques de calcul standard comme numpy, garantissant une totale autonomie logicielle et une confidentialité stricte des données manipulées.
+
+Compétences validées
+Au terme de cette étape, les compétences validées concernent l'algoritmique textuelle appliquée au traitement du langage naturel, la manipulation et l'exécution locale de modèles de Deep Learning, ainsi que la compréhension pratique des espaces vectoriels et de la représentation mathématique du sens.
+
+Ouverture vers l'étape suivante
+Une fois l'ensemble du corpus découpé et converti en vecteurs mathématiques, le projet s'oriente vers leur persistance. L'étape suivante consistera à installer et configurer une base de données vectorielle locale et à développer la couche back-end sous forme d'API REST pour automatiser l'indexation de ces données.
+
+-------------------------------------------------------------------------------- FIN
+
+De: "nasreddine bouhai" <nasreddine.bouhai@univ-paris8.fr>
+À: "nbouhai" <nbouhai@univ-paris8.fr>
+Envoyé: Dimanche 27 Septembre 2026 16:24:37
+Objet: M2THYP 2026/2027 :   Projet "WebCognitive Engine"  - ETAPE 2 / Pipeline de Parsing et Prétraitement
+
+Fiche pédagogique - Étape 2 / 8 Projet : WebCognitive Engine
+Pipeline de Parsing et Prétraitement
+
+Objectifs et contexte général
+Cette deuxième étape marque le passage de la collecte statique à la manipulation programmatique des données. L'objectif est d'automatiser l'extraction du texte brut à travers l'ensemble des formats de fichiers hétérogènes composant le corpus thématique, puis de nettoyer ces données textuelles pour les rendre exploitables par les étapes ultérieures d'intelligence artificielle.
+
+Activités à mener et exemples
+La première composante de cette étape consiste à concevoir des scripts en langage Python (ou autres) capables de lire automatiquement les différents types de fichiers. Par exemple, pour un fichier PDF issu du corpus sur la transition énergétique, il s'agit d'écrire un script utilisant une bibliothèque spécialisée pour extraire le contenu textuel tout en éliminant les éléments parasites récurrents, tels que les en-têtes de pages, les pieds de page ou les numéros de page isolés. De la même manière, le traitement des fichiers HTML exige l'isolation du contenu textuel principal d'une page web en écartant les menus de navigation, les balises publicitaires ou le code superflu.
+
+La seconde composante porte sur le nettoyage et la normalisation des chaînes de caractères extraites. Cette phase recourt à l'utilisation d'expressions régulières (Regex) pour corriger les anomalies courantes : suppression des espaces multiples, fusion des sauts de ligne intempestifs ou correction des problèmes d'encodage de caractères accentués. Par exemple, un texte extrait comportant des retours à la ligne au milieu des phrases doit être uniformisé pour reconstituer des paragraphes propres. Enfin, l'ensemble des données ainsi nettoyées est structuré et exporté sous un format d'échange unifié, tel que des fichiers au format JSON ou Markdown, contenant à la fois le texte brut et les métadonnées de base associées (nom du fichier d'origine, date, format).
+
+Technologies et outils libres mobilisés
+Le développement s'appuie entièrement sur l'écosystème open-source en langage Python. Pour l'extraction de documents, l'utilisation de bibliothèques libres et spécialisées est mise en œuvre, telles que pdfplumber ou PyPDF pour l'analyse des fichiers PDF, BeautifulSoup pour le traitement des pages HTML, et python-docx pour la lecture des documents textuels au format Word. Le nettoyage des chaînes de caractères repose sur les modules natifs de Python, notamment la bibliothèque re dédiée aux expressions régulières, ainsi que la manipulation de fichiers structurés en JSON et Markdown.
+
+Compétences validées
+Au terme de cette étape, les compétences validées portent sur le traitement de données textuelles de bas niveau (NLP préparatoire). S'y ajoutent la conception d'une architecture logicielle modulaire capable de s'adapter à la pluralité des formats de fichiers, ainsi que la normalisation rigoureuse de flux de données hétérogènes en vue de leur industrialisation logicielle.
+
+Ouverture vers l'étape suivante
+Une fois le corpus entièrement extrait, nettoyé et normalisé sous un format textuel unifié, le projet s'oriente vers la préparation mathématique des données. L'étape suivante consistera à implémenter la stratégie de découpage contextuel (chunking) et à intégrer un modèle d'embedding local pour transformer ces segments de texte en représentations vectorielles.
+
+-------------------------------------------------------------------------------- FIN
+
+>
+>
+>
+>
+>
+>
+
+Fiche pédagogique explicative - Étape 1 / 8 Projet : WebCognitive
+Cadrage, Corpus et Stratégie d'Ingestion
+
+Objectifs et contexte général
+Cette première étape pose les fondations du projet. Il s'agit de définir le périmètre fonctionnel de l'application et de constituer un corpus documentaire personnel, hétérogène et cohérent, ancré obligatoirement autour d'une thématique unique et clairement délimitée. Cette phase initiale englobe également l'initialisation de l'environnement de travail et du versioning du code, indispensables à toute démarche d'ingénierie logicielle rigoureuse.
+
+Activités à mener et exemples
+La constitution du corpus consiste à rassembler entre 30 et 50 documents textuels aux formats variés (fichiers PDF, pages HTML, documents Word .docx, fichiers texte brut .txt), impérativement réunis autour d'un thème unique et unifié, et non d'un mélange de sujets hétéroclites. Pour garantir la cohérence sémantique indispensable au futur moteur de recherche, il est exigé d'écarter tout assemblage aléatoire de documents sans lien thématique.
+
+À titre d'exemples, plusieurs thématiques simples à constituer et riches en sources ouvertes sont recommandées :
+* La transition énergétique et le climat : Un corpus composé de rapports d'agences publiques (au format PDF), d'articles de vulgarisation scientifique (au format HTML) et de notes de synthèse sur l'éolien ou le solaire (au format Word).
+* L'histoire de l'internet et des réseaux : Un ensemble de documents regroupant des spécifications techniques historiques, des articles académiques sur l'évolution du protocole IP et des biographies de figures pionnières de l'informatique.
+* La législation de la protection des données (RGPD) : Un ensemble textuel regroupant les textes de lois officiels, des guides de conformité pour les entreprises et des cas pratiques de jurisprudence.
+Sur la base de la thématique choisie, il est demandé de procéder à une exploration visuelle des fichiers du corpus avant d'écrire la moindre ligne de code : ouvrir manuellement les documents, repérer des passages précis ou des chiffres clés (par exemple, localiser un tableau sur la production énergétique à la page 14 d'un fichier PDF), et formaliser par écrit des questions de validation dont la réponse se trouve explicitement dans ces fichiers. Par exemple, il s'agit de formuler par écrit une question cible telle que : "Quel est le volume de gigawatts prévu pour le solaire photovoltaïque selon le document officiel ?". Cette démarche d'audit en amont permet de s'assurer que le contenu des documents est riche et exploitable, afin d'éviter de s'engager avec un corpus inadapté.
+
+L'environnement de développement est configuré par l'initialisation d'un dépôt Git et la mise en place d'une arborescence propre, séparant le dossier des sources brutes de celui du code à venir.
+
+Technologies et outils libres mobilisés
+L'ensemble de la démarche repose sur des standards ouverts et des outils entièrement libres. Le suivi des modifications et l'engagement du code s'appuient sur le système de gestion de version Git. La documentation et la structuration des métadonnées font appel à des formats textuels ouverts comme le Markdown (.md) et le JSON. Côté environnement, l'utilisation d'une configuration Python isolée via un environnement virtuel garantit la reproductibilité et la propreté du poste de travail.
+
+Compétences validées
+Au terme de cette étape, les compétences validées concernent l'analyse et la spécification fonctionnelle, à travers la capacité à délimiter un projet informatique réaliste et à rédiger un cahier des charges synthétique. S'y ajoute la maîtrise de la collecte, de l'audit et de la structuration de données thématiques et hétérogènes en amont de tout traitement informatique, tout en intégrant les bonnes pratiques du versioning de code.
+
+Ouverture vers l'étape suivante
+Une fois le corpus thématique validé et versionné, le projet s'oriente vers la phase active de traitement des données. L'étape suivante consiste à concevoir et coder le pipeline d'ingestion et de parsing, afin d'automatiser par le code l'extraction et le nettoyage du texte brut à travers l'ensemble des formats de fichiers collectés.
+
+-------------------------------------------------------------------------------- FIN
+
+> Bonjour à toutes et à tous,
+> 
+> On a commencé la semaine dernière à introduire le cours de lundi 12h00-15h00.
+> 
+> Voici ci-après, une présentation sommaire de ce que vous allez travailler dans le cadre de cours (Techniques Informatiques et Web)
+> 
+> Je vous laisse découvrir.  Vous recevrez  les consignes et les détails de chaque étapes  au fur et à mesure,  attention : vous ne devez pas allez trop vite dans la construction de la solution, vous devez respecter certaines consignes et exigences, je vous recommande faire et suivre les étapes pour laisser aussi le temps aux autres projets  qui sont aussi exigeants en temps et en efforts de recherche et de veille technologique, de conception et développement...
+> 
+> Bon courage,
+> 
+------------------------------------------------------------------------------------------------------------------------------------
+Projet commun :  WebCognitive Engine
+Du Corpus Multi-Formats au Moteur de Recherche Sémantique & Analytique
+Enjeux et Défis
+À l'ère de l'Intelligence Artificielle Générative, la recherche d'information a complètement changé : on ne cherche plus des mots-clés exacts, on cherche du sens.
+Durant ce projet, chaque étudiant va concevoir, développer et déployer en autonomie sa propre application web intelligente, capable de transformer un ensemble de documents hétérogènes (PDF, HTML, Word, TXT) en un assistant conversationnel expert et interactif, le tout 100% en local et en solutions libres (sans dépendance à des services cloud payants).
+Ce que vous allez construire (L'Architecture) :
+1. Un pipeline d'ingestion et de nettoyage pour automatiser la lecture et la normalisation de tes documents.
+2. Un système de vectorisation sémantique (via embeddings et chunking) pour traduire le texte en données mathématiques exploitables.
+3. Une base de données vectorielle et un Back-end sur-mesure (API REST avec FastAPI) pour automatiser l'indexation et la recherche.
+4. Une IA locale intégrée (via RAG - Retrieval-Augmented Generation) pour interroger ton corpus en langage naturel sans hallucination, avec traçabilité des sources.
+5. Un Front-end web moderne doté d'un module de Dataviz pour interagir en direct avec ton moteur et visualiser les analyses de ton corpus.
+Le Format du Projet
+* Travail 100% individuel : Tu choisis ton propre corpus thématique (20 à 50 documents) et tu mènes ton application de A à Z.
+* Durée : 8 semaines de progression, jalonné par étapes (de l'ingestion brute jusqu'au dashboard final et la soutenance), la dernière semaine sera consacrée à la validation finale, possible de valider dès la 9ème séance.
+* Stack technologique libre : Python, Hugging Face, ChromaDB/FAISS, FastAPI, Ollama (LLM local), Streamlit/Gradio ou web front-end, et outils de Dataviz open-source.
+Compétences clés validées à la fin :
+* Développement Back-end et création d'API REST.
+* Manipulation de bases de données non relationnelles (vectorielles).
+* Intégration de modèles d'IA et de Deep Learning en local (NLP, embeddings, RAG).
+* Conception d'interfaces web interactives et de tableaux de bord de visualisation de données.
+* Maîtrise de l'écosystème open-source et des bonnes pratiques de code (Git).
+

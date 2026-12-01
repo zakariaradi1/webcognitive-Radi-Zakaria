@@ -1,0 +1,21 @@
+Fiche pédagogique — Étape 5 / 8 Projet : WebCognitive Engine 
+Moteur de Recherche Sémantique et Pipeline RAG (Local) 
+
+Objectifs et contexte général 
+Cette cinquième étape constitue le cœur intelligent du projet. L'objectif est d'implémenter un moteur de recherche sémantique capable de retrouver les passages les plus pertinents d'un corpus face à une question en langage naturel, puis de coupler cette recherche à un modèle linguistique (LLM) exécuté entièrement en local pour mettre en place une architecture RAG (Retrieval-Augmented Generation) souveraine et sans hallucination superflue. 
+
+Activités à mener et exemples 
+La première activité consiste à développer l'algorithme de recherche par similarité au sein de la base de données vectorielle. Lorsqu'un utilisateur soumet une question (par exemple : "Quelles sont les prévisions de production pour l'énergie éolienne ?" ), le système convertit cette requête en vecteur, puis calcule la similarité cosinus avec l'ensemble des segments stockés pour extraire automatiquement les $K$ morceaux de texte les plus proches ( Top-K chunks ). 
+
+La seconde activité porte sur l'orchestration du pipeline RAG à proprement parler. Le code back-end récupère ces segments textuels pertinents et les injecte dynamiquement dans un modèle de prompt structuré à destination du LLM local. Par exemple, le prompt système est configuré ainsi : "À partir uniquement du contexte textuel fourni ci-dessous, réponds précisément à la question de l'utilisateur. Si la réponse n'y est pas, indique que tu ne sais pas" . Cette contrainte stricte permet d'interroger un modèle (comme Mistral ou Llama via un outil local) en l'empêchant de générer des informations erronées ou inventées. Enfin, un nouvel endpoint API est créé pour exposer ce service de chat sémantique. 
+
+Technologies et outils libres mobilisés 
+L'ensemble de la brique d'intelligence artificielle repose sur des outils ouverts et locaux. L'exécution du modèle de langage s'appuie sur des solutions libres telles qu' Ollama , permettant de faire tourner des LLM open-source directement sur la machine de l'étudiant. Les calculs de similarité et la logique d'orchestration sont gérés via des scripts Python modulaires, garantissant l'absence totale de dépendance ou de coût lié à des API cloud externes. 
+
+Compétences validées 
+Au terme de cette étape, les compétences validées portent sur l'implémentation de la recherche d'information sémantique, la maîtrise du Prompt Engineering appliqué aux architectures RAG, ainsi que l'intégration et l'orchestration de systèmes d'IA générative locaux et souverains. 
+
+Ouverture vers l'étape suivante 
+Une fois le moteur RAG fonctionnel et piloté par le back-end, le projet s'oriente vers la restitution auprès de l'utilisateur final. L'étape suivante consistera à concevoir et développer l'interface web front-end pour permettre d'interagir visuellement avec l'application sous forme de chat. 
+
+-------------------------------------------------------------------------------- 

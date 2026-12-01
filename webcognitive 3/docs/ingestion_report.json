@@ -1,0 +1,225 @@
+{
+  "documents": [
+    {
+      "filename": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+      "output": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf.json",
+      "characters": 185857,
+      "units": 38,
+      "empty_units": 0
+    },
+    {
+      "filename": "CNPEN_avis7_06_09_2023_web-rs2.pdf",
+      "output": "CNPEN_avis7_06_09_2023_web-rs2.pdf.json",
+      "characters": 91901,
+      "units": 24,
+      "empty_units": 1
+    },
+    {
+      "filename": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+      "output": "OJ%3AL_202401689%3AFR%3ATXT.pdf.json",
+      "characters": 669713,
+      "units": 144,
+      "empty_units": 0
+    },
+    {
+      "filename": "Paleari_-_PhD_Thesis.pdf",
+      "output": "Paleari_-_PhD_Thesis.pdf.json",
+      "characters": 494390,
+      "units": 253,
+      "empty_units": 6
+    },
+    {
+      "filename": "TR-532.pdf",
+      "output": "TR-532.pdf.json",
+      "characters": 25141,
+      "units": 5,
+      "empty_units": 0
+    },
+    {
+      "filename": "aiacto_reconnaissance_emotions.html",
+      "output": "aiacto_reconnaissance_emotions.html.json",
+      "characters": 1237,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2203.06935.pdf",
+      "output": "arxiv_2203.06935.pdf.json",
+      "characters": 251252,
+      "units": 46,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2408.15777.pdf",
+      "output": "arxiv_2408.15777.pdf.json",
+      "characters": 127112,
+      "units": 20,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2409.07388.pdf",
+      "output": "arxiv_2409.07388.pdf.json",
+      "characters": 146770,
+      "units": 22,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2503.17473.pdf",
+      "output": "arxiv_2503.17473.pdf.json",
+      "characters": 157378,
+      "units": 70,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2506.12605.pdf",
+      "output": "arxiv_2506.12605.pdf.json",
+      "characters": 140308,
+      "units": 42,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2601.12181.pdf",
+      "output": "arxiv_2601.12181.pdf.json",
+      "characters": 104594,
+      "units": 18,
+      "empty_units": 0
+    },
+    {
+      "filename": "arxiv_2606.04150.pdf",
+      "output": "arxiv_2606.04150.pdf.json",
+      "characters": 28216,
+      "units": 11,
+      "empty_units": 0
+    },
+    {
+      "filename": "centre_inffo_ai_act.html",
+      "output": "centre_inffo_ai_act.html.json",
+      "characters": 4122,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "chronologie_ia_emotions.txt",
+      "output": "chronologie_ia_emotions.txt.json",
+      "characters": 1385,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "cnil_agents_conversationnels.html",
+      "output": "cnil_agents_conversationnels.html.json",
+      "characters": 5466,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_ai_act_article5_emotions.docx",
+      "output": "fiche_ai_act_article5_emotions.docx.json",
+      "characters": 2055,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_cnpen_avis3_agents_conversationnels.docx",
+      "output": "fiche_cnpen_avis3_agents_conversationnels.docx.json",
+      "characters": 1739,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_compagnons_virtuels_replika.docx",
+      "output": "fiche_compagnons_virtuels_replika.docx.json",
+      "characters": 1810,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_paleari_informatique_affective.docx",
+      "output": "fiche_paleari_informatique_affective.docx.json",
+      "characters": 1630,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_picard_building_hal.docx",
+      "output": "fiche_picard_building_hal.docx.json",
+      "characters": 1406,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "fiche_synthese_reconnaitre_simuler_encadrer.docx",
+      "output": "fiche_synthese_reconnaitre_simuler_encadrer.docx.json",
+      "characters": 1811,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "glossaire_ia_emotions.txt",
+      "output": "glossaire_ia_emotions.txt.json",
+      "characters": 2542,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "ladn_replika.html",
+      "output": "ladn_replika.html.json",
+      "characters": 6177,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "letemps_saint_valentin_ia.html",
+      "output": "letemps_saint_valentin_ia.html.json",
+      "characters": 3467,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "notes_ai_act_emotions.txt",
+      "output": "notes_ai_act_emotions.txt.json",
+      "characters": 1658,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "pixie_ia_emotionnelle.html",
+      "output": "pixie_ia_emotionnelle.html.json",
+      "characters": 9327,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "reply_informatique_affective.html",
+      "output": "reply_informatique_affective.html.json",
+      "characters": 4387,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "revuepolitique_emotions.html",
+      "output": "revuepolitique_emotions.html.json",
+      "characters": 6537,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "risques_compagnons_virtuels.txt",
+      "output": "risques_compagnons_virtuels.txt.json",
+      "characters": 1656,
+      "units": 1,
+      "empty_units": 0
+    },
+    {
+      "filename": "telquel_compagnons_ia.html",
+      "output": "telquel_compagnons_ia.html.json",
+      "characters": 4021,
+      "units": 1,
+      "empty_units": 0
+    }
+  ],
+  "errors": [],
+  "ignored": [
+    "3-37.webloc"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "python": "3.12",
+  "platform": "Linux CPU",
+  "packages": {
+    "pdfplumber": "0.11.9",
+    "beautifulsoup4": "4.15.0",
+    "python-docx": "1.2.0",
+    "ftfy": "6.3.1",
+    "numpy": "2.3.5",
+    "sentence-transformers": "6.1.0",
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "huggingface-hub": "1.33.0"
+  },
+  "note": "Versions de la validation ici ; les r\u00e9solutions macOS peuvent diff\u00e9rer."
+}

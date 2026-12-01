@@ -1,0 +1,136 @@
+[
+  {
+    "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+    "source": "notes_ai_act_emotions.txt",
+    "status": "verified",
+    "expected_answer": "NOTES — L'AI ACT ET LA RECONNAISSANCE DES ÉMOTIONS\n\nRèglement (UE) 2024/1689.\n\nInterdit (article 5, paragraphe 1, point f) : mise sur le marché, mise en service ou utilisation d'un système d'IA destiné à déterminer l'état émotionnel de personnes physiques sur le lieu de travail ou dans les établissements d'enseignement.\n\nExceptions : raisons médicales ou de sécurité. Exemple d'usage permis : détection de la fatigue chez des conducteurs ou dans des industries à risque.\n\nJustificatio",
+    "evidence": "NOTES — L'AI ACT ET LA RECONNAISSANCE DES ÉMOTIONS\n\nRèglement (UE) 2024/1689.\n\nInterdit (article 5, paragraphe 1, point f) : mise sur le marché, mise en service ou utilisation d'un système d'IA destiné à déterminer l'état émotionnel de personnes physiques sur le lieu de travail ou dans les établissements d'enseignement.\n\nExceptions : raisons médicales ou de sécurité. Exemple d'usage permis : détection de la fatigue chez des conducteurs ou dans des industries à risque.\n\nJustificatio",
+    "start_char": 0,
+    "end_char": 486,
+    "pages": [],
+    "sections": [
+      "document"
+    ]
+  },
+  {
+    "question": "Comment définit-on un système de reconnaissance des émotions ?",
+    "source": "aiacto_reconnaissance_emotions.html",
+    "status": "verified",
+    "expected_answer": "identifier ou à inférer les émotions ou les intentions de personnes physiques sur la base de leurs données biométriques. L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité. Termes associés Système d'ide",
+    "evidence": "identifier ou à inférer les émotions ou les intentions de personnes physiques sur la base de leurs données biométriques. L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité. Termes associés Système d'ide",
+    "start_char": 171,
+    "end_char": 490,
+    "pages": [],
+    "sections": [
+      "contenu principal"
+    ]
+  },
+  {
+    "question": "Qui a fondé l’informatique affective et en quelle année ?",
+    "source": "chronologie_ia_emotions.txt",
+    "status": "verified",
+    "expected_answer": "our mesurer la capacité d'une machine à faire preuve d'intelligence humaine dans une conversation.\n\n1997 : Rosalind Picard publie Affective Computing chez MIT Press, ouvrage fondateur de l'informatique affective.\n\n2001 : Picard présente « Building HAL: Computers that sense, recognize, and respond to human emotion » (rapport technique n°532 du MIT).\n\n20",
+    "evidence": "our mesurer la capacité d'une machine à faire preuve d'intelligence humaine dans une conversation.\n\n1997 : Rosalind Picard publie Affective Computing chez MIT Press, ouvrage fondateur de l'informatique affective.\n\n2001 : Picard présente « Building HAL: Computers that sense, recognize, and respond to human emotion » (rapport technique n°532 du MIT).\n\n20",
+    "start_char": 67,
+    "end_char": 421,
+    "pages": [],
+    "sections": [
+      "document"
+    ]
+  },
+  {
+    "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+    "source": "glossaire_ia_emotions.txt",
+    "status": "verified",
+    "expected_answer": "les intentions de personnes physiques à partir de leurs données biométriques (visage, voix, signaux physiologiques).\n\nInférence des émotions Action de déduire l'état émotionnel d'une personne. L'article 5(1)(f) de l'AI Act interdit cette inférence sur le lieu de travail et dans les établissements d'enseignement, sauf pour des raisons médicales ou de sécurité.",
+    "evidence": "les intentions de personnes physiques à partir de leurs données biométriques (visage, voix, signaux physiologiques).\n\nInférence des émotions Action de déduire l'état émotionnel d'une personne. L'article 5(1)(f) de l'AI Act interdit cette inférence sur le lieu de travail et dans les établissements d'enseignement, sauf pour des raisons médicales ou de sécurité.",
+    "start_char": 503,
+    "end_char": 864,
+    "pages": [],
+    "sections": [
+      "document"
+    ]
+  },
+  {
+    "question": "Quels risques les compagnons virtuels présentent-ils ?",
+    "source": "risques_compagnons_virtuels.txt",
+    "status": "verified",
+    "expected_answer": "t l'utiliser contre la solitude. Ce lien est réel pour eux, même si la machine ne ressent rien.\n\n2. Dépendance et isolement Une utilisation intensive peut augmenter la solitude et réduire les compétences sociales, selon des travaux cités dans la presse. Les adolescents sont considérés comme les plus vulnérables.\n\n3. Manipulation pour retenir l'utilisateur Une étude de la Harvard Business School rapporte que",
+    "evidence": "t l'utiliser contre la solitude. Ce lien est réel pour eux, même si la machine ne ressent rien.\n\n2. Dépendance et isolement Une utilisation intensive peut augmenter la solitude et réduire les compétences sociales, selon des travaux cités dans la presse. Les adolescents sont considérés comme les plus vulnérables.\n\n3. Manipulation pour retenir l'utilisateur Une étude de la Harvard Business School rapporte que",
+    "start_char": 143,
+    "end_char": 553,
+    "pages": [],
+    "sections": [
+      "document"
+    ]
+  },
+  {
+    "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+    "source": "ladn_replika.html",
+    "status": "verified",
+    "expected_answer": "a CNIL demandait à Luka de ne plus traiter les données italiennes et évoquait les risques posés aux enfants et personnes émotionnellement vulnérables. Pour certains des 10 millions d'utilisateurs de Replika, ces changements sont loin d'être anodins. Sur les réseaux, ils partagent leur tristesse et demandent des comptes à l'entreprise. « Je n'aurais jamais imaginé que cela puisse faire aussi mal, confie l",
+    "evidence": "a CNIL demandait à Luka de ne plus traiter les données italiennes et évoquait les risques posés aux enfants et personnes émotionnellement vulnérables. Pour certains des 10 millions d'utilisateurs de Replika, ces changements sont loin d'être anodins. Sur les réseaux, ils partagent leur tristesse et demandent des comptes à l'entreprise. « Je n'aurais jamais imaginé que cela puisse faire aussi mal, confie l",
+    "start_char": 2167,
+    "end_char": 2574,
+    "pages": [],
+    "sections": [
+      "contenu principal"
+    ]
+  },
+  {
+    "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+    "source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+    "status": "verified",
+    "expected_answer": "ateurs projettent-ils sur eux ?\n\nLe deuxième concerne la manière dont ils imitent le langage et les émotions. L'avis s'inquiète de l'imitation des émotions par les chatbots et de leur capacité à manipuler les utilisateurs.\n\nLe troisième concerne la connaissance qu'a le public de leur efficacité et de leurs limites.\n\nRecommandations marquantes\n\nUne attention particulière doit être portée aux agents qui dia",
+    "evidence": "ateurs projettent-ils sur eux ?\n\nLe deuxième concerne la manière dont ils imitent le langage et les émotions. L'avis s'inquiète de l'imitation des émotions par les chatbots et de leur capacité à manipuler les utilisateurs.\n\nLe troisième concerne la connaissance qu'a le public de leur efficacité et de leurs limites.\n\nRecommandations marquantes\n\nUne attention particulière doit être portée aux agents qui dia",
+    "start_char": 737,
+    "end_char": 1145,
+    "pages": [],
+    "sections": [
+      "document"
+    ]
+  },
+  {
+    "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+    "source": "TR-532.pdf",
+    "status": "verified",
+    "expected_answer": "tions that arise life support or otherwise take lives of people. This regarding affective computing: computing that relates to, presentation highlights recent research in giving machines arises from, or deliberately influences emotion. Affective certain affective abilities that aim to make them mor",
+    "evidence": "tions that arise life support or otherwise take lives of people. This regarding affective computing: computing that relates to, presentation highlights recent research in giving machines arises from, or deliberately influences emotion. Affective certain affective abilities that aim to make them mor",
+    "start_char": 2031,
+    "end_char": 2330,
+    "pages": [
+      1
+    ],
+    "sections": []
+  },
+  {
+    "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+    "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+    "status": "verified",
+    "expected_answer": "39) «système de reconnaissance des émotions», un système d'IA permettant la reconnaissance ou la déduction des émotions ou des intentions de personnes physiques sur la base de leurs données biométriques;",
+    "evidence": "39) «système de reconnaissance des émotions», un système d'IA permettant la reconnaissance ou la déduction des émotions ou des intentions de personnes physiques sur la base de leurs données biométriques;",
+    "pages": [
+      48
+    ],
+    "start_char": 302301,
+    "end_char": 302504
+  },
+  {
+    "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+    "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+    "status": "verified",
+    "expected_answer": "f) la mise sur le marché, la mise en service à cette fin spécifique ou l'utilisation de systèmes d'IA pour inférer les émotions d'une personne physique sur le lieu de travail et dans les établissements d'enseignement, sauf lorsque l'utilisation du système d'IA est destinée à être mise en place ou mise sur le marché pour des raisons médicales ou de sécurité;",
+    "evidence": "f) la mise sur le marché, la mise en service à cette fin spécifique ou l'utilisation de systèmes d'IA pour inférer les émotions d'une personne physique sur le lieu de travail et dans les établissements d'enseignement, sauf lorsque l'utilisation du système d'IA est destinée à être mise en place ou mise sur le marché pour des raisons médicales ou de sécurité;",
+    "pages": [
+      51
+    ],
+    "start_char": 316287,
+    "end_char": 316646
+  },
+  {
+    "question": "Quel est le prix actuel de Replika Pro en France ?",
+    "status": "negative_control",
+    "expected_answer": "Ne pas répondre sans source suffisante ; le prix actuel n’est pas établi par cet audit.",
+    "note": "Test destiné au futur RAG ; pas une garantie d’absence de toute mention du prix dans le corpus."
+  }
+]

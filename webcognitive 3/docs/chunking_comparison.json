@@ -1,0 +1,32 @@
+[
+  {
+    "size": 300,
+    "overlap": 60,
+    "count": 12470,
+    "min": 103,
+    "max": 300,
+    "mean": 258.99013632718527,
+    "under_100": 0,
+    "note": "Mesure structurelle seulement ; qualité sémantique à mesurer après embeddings."
+  },
+  {
+    "size": 500,
+    "overlap": 100,
+    "count": 7524,
+    "min": 131,
+    "max": 500,
+    "mean": 429.7270069112174,
+    "under_100": 0,
+    "note": "Mesure structurelle seulement ; qualité sémantique à mesurer après embeddings."
+  },
+  {
+    "size": 800,
+    "overlap": 160,
+    "count": 4619,
+    "min": 187,
+    "max": 800,
+    "mean": 696.7744100454644,
+    "under_100": 0,
+    "note": "Mesure structurelle seulement ; qualité sémantique à mesurer après embeddings."
+  }
+]

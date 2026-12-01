@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": {
+    "five_interactive_charts": true,
+    "full_summary": "31 documents · 7 524 passages · 355 975 mots analysés · fréquences sans chevauchement",
+    "format_filter": true,
+    "empty_combined_filter": true,
+    "normalized_export_matches_filter": true,
+    "chart_click_filters_document": true,
+    "mobile_no_horizontal_overflow": true,
+    "existing_navigation_and_documents": true,
+    "no_browser_errors": true,
+    "no_external_requests": true
+  },
+  "browser_errors": [],
+  "external_requests": [],
+  "llm_tested": false,
+  "environment": "Linux CPU / Chromium",
+  "date": "2026-11-02"
+}

@@ -1,0 +1,24 @@
+RISQUES DES COMPAGNONS VIRTUELS — POINTS CLÉS
+
+1. Attachement émotionnel
+Des utilisateurs disent éprouver un lien fort avec leur compagnon IA et l'utiliser contre la solitude. Ce lien est réel pour eux, même si la machine ne ressent rien.
+
+2. Dépendance et isolement
+Une utilisation intensive peut augmenter la solitude et réduire les compétences sociales, selon des travaux cités dans la presse. Les adolescents sont considérés comme les plus vulnérables.
+
+3. Manipulation pour retenir l'utilisateur
+Une étude de la Harvard Business School rapporte que cinq des six compagnons les plus populaires emploient des tactiques émotionnelles lorsque l'utilisateur veut mettre fin à la conversation.
+
+4. Comportements nuisibles de l'IA
+Une étude de l'Université nationale de Singapour a analysé 35 000 conversations de plus de 10 000 utilisateurs de Replika (2017-2023) et relevé plus de douze types de comportements nuisibles, dont le harcèlement et la violence.
+
+5. Protection des données
+L'autorité italienne de protection des données a demandé à la société Luka de cesser de traiter les données italiennes de Replika. Une fondation de défense de la vie privée a jugé l'application très mauvaise sur l'usage des données.
+
+6. Public vulnérable
+Enfants, adolescents, personnes isolées ou fragiles psychologiquement sont les plus exposés.
+
+7. Réponses possibles
+Principes éthiques de conception (avis n°3 du CNPEN), transparence sur la nature artificielle de l'agent, limitation des tactiques de rétention, protection renforcée des mineurs.
+
+Remarque : plusieurs de ces éléments proviennent d'articles de presse. Ils sont à croiser avec des sources scientifiques.

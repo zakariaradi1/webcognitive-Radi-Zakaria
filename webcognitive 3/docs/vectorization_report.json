@@ -1,0 +1,12 @@
+{
+  "size": 500,
+  "overlap": 100,
+  "chunks": 7524,
+  "documents": 31,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_status": "completed",
+  "dimensions": 384,
+  "max_tokens": 419,
+  "model_max_seq_length": 512,
+  "vectors_sha256": "5771bc0217ac5ae8efdcbda215acfaa5bea9b87ae4db3e127fe714abdb20cbd6"
+}

@@ -1,0 +1,304 @@
+{
+  "metric": "source_recall_at_3",
+  "count": 10,
+  "recall": 0.3,
+  "results": [
+    {
+      "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+      "expected_source": "notes_ai_act_emotions.txt",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "glossaire_ia_emotions.txt",
+          "chunk_id": 2,
+          "pages": [],
+          "score": 0.8332042694091797
+        },
+        {
+          "source": "aiacto_reconnaissance_emotions.html",
+          "chunk_id": 0,
+          "pages": [],
+          "score": 0.8180947303771973
+        },
+        {
+          "source": "pixie_ia_emotionnelle.html",
+          "chunk_id": 4,
+          "pages": [],
+          "score": 0.8020774722099304
+        }
+      ]
+    },
+    {
+      "question": "Comment définit-on un système de reconnaissance des émotions ?",
+      "expected_source": "aiacto_reconnaissance_emotions.html",
+      "hit_top3": true,
+      "results": [
+        {
+          "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "chunk_id": 89,
+          "pages": [
+            5
+          ],
+          "score": 0.8902521133422852
+        },
+        {
+          "source": "aiacto_reconnaissance_emotions.html",
+          "chunk_id": 0,
+          "pages": [],
+          "score": 0.8779944181442261
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 114,
+          "pages": [
+            22
+          ],
+          "score": 0.8562755584716797
+        }
+      ]
+    },
+    {
+      "question": "Qui a fondé l’informatique affective et en quelle année ?",
+      "expected_source": "chronologie_ia_emotions.txt",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+          "chunk_id": 331,
+          "pages": [
+            20
+          ],
+          "score": 0.6748406887054443
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 983,
+          "pages": [
+            165,
+            166
+          ],
+          "score": 0.6468768119812012
+        },
+        {
+          "source": "TR-532.pdf",
+          "chunk_id": 80,
+          "pages": [
+            5
+          ],
+          "score": 0.6384596824645996
+        }
+      ]
+    },
+    {
+      "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+      "expected_source": "glossaire_ia_emotions.txt",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 114,
+          "pages": [
+            22
+          ],
+          "score": 0.8740015029907227
+        },
+        {
+          "source": "fiche_ai_act_article5_emotions.docx",
+          "chunk_id": 2,
+          "pages": [],
+          "score": 0.8269725441932678
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 101,
+          "pages": [
+            21
+          ],
+          "score": 0.8186142444610596
+        }
+      ]
+    },
+    {
+      "question": "Quels risques les compagnons virtuels présentent-ils ?",
+      "expected_source": "risques_compagnons_virtuels.txt",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "arxiv_2506.12605.pdf",
+          "chunk_id": 243,
+          "pages": [
+            21
+          ],
+          "score": 0.6082955598831177
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 1416,
+          "pages": [
+            243
+          ],
+          "score": 0.6013603210449219
+        },
+        {
+          "source": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+          "chunk_id": 147,
+          "pages": [
+            10
+          ],
+          "score": 0.5943495631217957
+        }
+      ]
+    },
+    {
+      "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+      "expected_source": "ladn_replika.html",
+      "hit_top3": true,
+      "results": [
+        {
+          "source": "ladn_replika.html",
+          "chunk_id": 6,
+          "pages": [],
+          "score": 0.5283111333847046
+        },
+        {
+          "source": "risques_compagnons_virtuels.txt",
+          "chunk_id": 3,
+          "pages": [],
+          "score": 0.5004806518554688
+        },
+        {
+          "source": "chronologie_ia_emotions.txt",
+          "chunk_id": 2,
+          "pages": [],
+          "score": 0.44805434346199036
+        }
+      ]
+    },
+    {
+      "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+      "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+          "chunk_id": 401,
+          "pages": [
+            25
+          ],
+          "score": 0.7886512279510498
+        },
+        {
+          "source": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+          "chunk_id": 55,
+          "pages": [
+            5,
+            6
+          ],
+          "score": 0.7823822498321533
+        },
+        {
+          "source": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+          "chunk_id": 64,
+          "pages": [
+            6
+          ],
+          "score": 0.7813520431518555
+        }
+      ]
+    },
+    {
+      "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+      "expected_source": "TR-532.pdf",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 121,
+          "pages": [
+            23
+          ],
+          "score": 0.7646478414535522
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 66,
+          "pages": [
+            17
+          ],
+          "score": 0.7551499605178833
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 125,
+          "pages": [
+            24
+          ],
+          "score": 0.7533389329910278
+        }
+      ]
+    },
+    {
+      "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+      "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+      "hit_top3": false,
+      "results": [
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 148,
+          "pages": [
+            29
+          ],
+          "score": 0.8508750200271606
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 114,
+          "pages": [
+            22
+          ],
+          "score": 0.821020245552063
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "chunk_id": 72,
+          "pages": [
+            18
+          ],
+          "score": 0.7995764017105103
+        }
+      ]
+    },
+    {
+      "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+      "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+      "hit_top3": true,
+      "results": [
+        {
+          "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "chunk_id": 1686,
+          "pages": [
+            107
+          ],
+          "score": 0.6911421418190002
+        },
+        {
+          "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "chunk_id": 1722,
+          "pages": [
+            110
+          ],
+          "score": 0.686266303062439
+        },
+        {
+          "source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "chunk_id": 704,
+          "pages": [
+            35
+          ],
+          "score": 0.6823630332946777
+        }
+      ]
+    }
+  ],
+  "limitation": "Présence de la source, pas validation de la réponse ni absence d’hallucination."
+}

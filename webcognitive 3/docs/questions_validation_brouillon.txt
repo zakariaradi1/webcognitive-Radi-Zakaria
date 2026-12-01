@@ -1,0 +1,52 @@
+QUESTIONS DE VALIDATION — BROUILLON (à compléter avec fichier et page exacts)
+
+1. Que dit l'AI Act sur la reconnaissance des émotions au travail ou à l'école ?
+Réponse attendue : elle est interdite (article 5(1)(f)), sauf motifs médicaux ou de sécurité.
+Fichiers : centre_inffo_ai_act.html, aiacto_reconnaissance_emotions.html, notes_ai_act_emotions.txt
+
+2. Depuis quelle date l'interdiction de l'inférence des émotions s'applique-t-elle ?
+Réponse attendue : le 2 février 2025.
+Fichiers : centre_inffo_ai_act.html
+
+3. Comment l'AI Act définit-il un système de reconnaissance des émotions ?
+Réponse attendue : système destiné à identifier ou inférer des émotions ou des intentions à partir de données biométriques (article 3(39)).
+Fichiers : aiacto_reconnaissance_emotions.html
+
+4. Pourquoi le législateur européen s'inquiète-t-il de ces systèmes ?
+Réponse attendue : base scientifique fragile, expression des émotions variable selon les cultures et les situations (considérant 44).
+Fichiers : centre_inffo_ai_act.html
+
+5. Quels sont les trois enjeux éthiques identifiés par le CNPEN dans son avis n°3 ?
+Réponse attendue : le statut des agents, l'imitation du langage et des émotions, la connaissance du public sur leurs limites.
+Fichiers : avis CNPEN n°3 (PDF), fiche_cnpen_avis3_agents_conversationnels.docx
+
+6. Qu'est-ce que l'informatique affective et en quels volets se divise-t-elle ?
+Réponse attendue : calcul lié aux émotions ; affichage, reconnaissance, synthèse.
+Fichiers : thèse Paleari (PDF), glossaire_ia_emotions.txt
+
+7. Qui a fondé l'informatique affective ?
+Réponse attendue : Rosalind Picard (MIT), livre de 1997.
+Fichiers : chronologie_ia_emotions.txt, fiche_picard_building_hal.docx
+
+8. Quelles méthodes la thèse de Paleari utilise-t-elle pour extraire les émotions en temps réel ?
+Réponse attendue : expressions faciales et prosodie vocale.
+Fichiers : thèse Paleari (PDF)
+
+9. Que révèle l'étude de la Harvard Business School sur les compagnons IA ?
+Réponse attendue : cinq des six applications les plus populaires utilisent des tactiques émotionnelles pour retenir les utilisateurs.
+Fichiers : lebigdata_ex_toxique.html, risques_compagnons_virtuels.txt
+
+10. Pourquoi l'autorité italienne a-t-elle agi contre Replika ?
+Réponse attendue : demande à Luka de cesser de traiter les données italiennes, en raison des risques pour les enfants et personnes vulnérables.
+Fichiers : ladn_replika.html
+
+11. L'interdiction de l'AI Act couvre-t-elle l'inférence des intentions ?
+Réponse attendue : elle semble limitée à l'inférence des émotions (analyse du Future of Privacy Forum).
+Fichiers : fiche_ai_act_article5_emotions.docx
+
+12. Quelle catégorie de risque s'applique aux systèmes de reconnaissance des émotions hors travail et enseignement ?
+Réponse attendue : haut risque (article 6 et annexe III).
+Fichiers : notes_ai_act_emotions.txt
+
+13. Question « sans réponse » pour tester l'absence d'hallucination : Quel est le prix d'un abonnement Replika Pro en France ?
+Réponse attendue : le système doit répondre qu'il ne sait pas.

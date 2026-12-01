@@ -1,0 +1,403 @@
+{
+  "status": "passed",
+  "index": {
+    "collection": "corpus_413b6a20b3eac749de9b31b1",
+    "fingerprint": "413b6a20b3eac749de9b31b1734e215c253909018a97248cdb3bf2c906635146",
+    "chunks": 7524,
+    "documents": 31,
+    "indexed_at": "2026-10-12T12:56:28.256738+00:00",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "dimensions": 384,
+    "reused": true
+  },
+  "indexation_idempotente": true,
+  "persistance_apres_nouveau_client": true,
+  "http_routes_validated": [
+    "/api/health",
+    "/api/stats",
+    "/api/documents",
+    "/openapi.json",
+    "/",
+    "/assets/app.js",
+    "/assets/styles.css"
+  ],
+  "retrieval": [
+    {
+      "mode": "semantic",
+      "strict_source_recall_at_3": 0.3,
+      "questions": 10,
+      "checks": [
+        {
+          "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+          "expected_source": "notes_ai_act_emotions.txt",
+          "sources": [
+            "glossaire_ia_emotions.txt",
+            "aiacto_reconnaissance_emotions.html",
+            "pixie_ia_emotionnelle.html"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Comment définit-on un système de reconnaissance des émotions ?",
+          "expected_source": "aiacto_reconnaissance_emotions.html",
+          "sources": [
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "aiacto_reconnaissance_emotions.html",
+            "Paleari_-_PhD_Thesis.pdf"
+          ],
+          "hit_top3": true
+        },
+        {
+          "question": "Qui a fondé l’informatique affective et en quelle année ?",
+          "expected_source": "chronologie_ia_emotions.txt",
+          "sources": [
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "Paleari_-_PhD_Thesis.pdf",
+            "TR-532.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+          "expected_source": "glossaire_ia_emotions.txt",
+          "sources": [
+            "Paleari_-_PhD_Thesis.pdf",
+            "fiche_ai_act_article5_emotions.docx",
+            "Paleari_-_PhD_Thesis.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quels risques les compagnons virtuels présentent-ils ?",
+          "expected_source": "risques_compagnons_virtuels.txt",
+          "sources": [
+            "arxiv_2506.12605.pdf",
+            "Paleari_-_PhD_Thesis.pdf",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+          "expected_source": "ladn_replika.html",
+          "sources": [
+            "ladn_replika.html",
+            "risques_compagnons_virtuels.txt",
+            "chronologie_ia_emotions.txt"
+          ],
+          "hit_top3": true
+        },
+        {
+          "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+          "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+          "sources": [
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+          "expected_source": "TR-532.pdf",
+          "sources": [
+            "Paleari_-_PhD_Thesis.pdf",
+            "Paleari_-_PhD_Thesis.pdf",
+            "Paleari_-_PhD_Thesis.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "sources": [
+            "Paleari_-_PhD_Thesis.pdf",
+            "Paleari_-_PhD_Thesis.pdf",
+            "Paleari_-_PhD_Thesis.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "sources": [
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf"
+          ],
+          "hit_top3": true
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "strict_source_recall_at_3": 0.4,
+      "questions": 10,
+      "checks": [
+        {
+          "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+          "expected_source": "notes_ai_act_emotions.txt",
+          "sources": [
+            "pixie_ia_emotionnelle.html",
+            "pixie_ia_emotionnelle.html",
+            "aiacto_reconnaissance_emotions.html"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Comment définit-on un système de reconnaissance des émotions ?",
+          "expected_source": "aiacto_reconnaissance_emotions.html",
+          "sources": [
+            "aiacto_reconnaissance_emotions.html",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "fiche_ai_act_article5_emotions.docx"
+          ],
+          "hit_top3": true
+        },
+        {
+          "question": "Qui a fondé l’informatique affective et en quelle année ?",
+          "expected_source": "chronologie_ia_emotions.txt",
+          "sources": [
+            "fiche_paleari_informatique_affective.docx",
+            "glossaire_ia_emotions.txt",
+            "fiche_picard_building_hal.docx"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+          "expected_source": "glossaire_ia_emotions.txt",
+          "sources": [
+            "Paleari_-_PhD_Thesis.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "reply_informatique_affective.html"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quels risques les compagnons virtuels présentent-ils ?",
+          "expected_source": "risques_compagnons_virtuels.txt",
+          "sources": [
+            "fiche_synthese_reconnaitre_simuler_encadrer.docx",
+            "risques_compagnons_virtuels.txt",
+            "fiche_synthese_reconnaitre_simuler_encadrer.docx"
+          ],
+          "hit_top3": true
+        },
+        {
+          "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+          "expected_source": "ladn_replika.html",
+          "sources": [
+            "chronologie_ia_emotions.txt",
+            "risques_compagnons_virtuels.txt",
+            "fiche_compagnons_virtuels_replika.docx"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+          "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+          "sources": [
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+          "expected_source": "TR-532.pdf",
+          "sources": [
+            "fiche_paleari_informatique_affective.docx",
+            "Paleari_-_PhD_Thesis.pdf",
+            "TR-532.pdf"
+          ],
+          "hit_top3": true
+        },
+        {
+          "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "sources": [
+            "fiche_ai_act_article5_emotions.docx",
+            "aiacto_reconnaissance_emotions.html",
+            "notes_ai_act_emotions.txt"
+          ],
+          "hit_top3": false
+        },
+        {
+          "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "sources": [
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf"
+          ],
+          "hit_top3": true
+        }
+      ]
+    }
+  ],
+  "rag_provider": "llamacpp",
+  "rag_model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "rag": [
+    {
+      "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ?",
+      "elapsed_seconds": 22.49,
+      "answer": "L'AI Act définit un système de reconnaissance des émotions comme un système d'IA destiné à identifier ou déduire les émotions ou intentions de personnes physiques sur la base de leurs données biométriques. [S1]\n\nL'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité. [S2]\n\nLes cas d'utilisation de ces systèmes dépassent néanmoins largement le marché du travail. [S4]",
+      "claims": [
+        {
+          "text": "L'AI Act définit un système de reconnaissance des émotions comme un système d'IA destiné à identifier ou déduire les émotions ou intentions de personnes physiques sur la base de leurs données biométriques.",
+          "source_id": "S1",
+          "quote": "L'AI Act définit un système de reconnaissance des émotions comme un système d'IA destiné à identifier ou déduire les émotions ou intentions de personnes physiques sur la base de leurs données biométriques.",
+          "evidence_id": "E2"
+        },
+        {
+          "text": "L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité.",
+          "source_id": "S2",
+          "quote": "L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité.",
+          "evidence_id": "E6"
+        },
+        {
+          "text": "Les cas d'utilisation de ces systèmes dépassent néanmoins largement le marché du travail.",
+          "source_id": "S4",
+          "quote": "Les cas d'utilisation de ces systèmes dépassent néanmoins largement le marché du travail.",
+          "evidence_id": "E13"
+        }
+      ],
+      "sources": [
+        {
+          "source": "pixie_ia_emotionnelle.html",
+          "document_id": "750fb972cdd8e228",
+          "chunk_id": 4,
+          "id": "750fb972cdd8e228:4",
+          "start_char": 1301,
+          "end_char": 1722,
+          "pages": [],
+          "text": "cardiaque, conductance cutanée) ou les patterns linguistiques pour déduire les émotions ressenties. L'AI Act définit un système de reconnaissance des émotions comme un système d'IA destiné à identifier ou déduire les émotions ou intentions de personnes physiques sur la base de leurs données biométriques. Cette définition large couvre toutes les technologies d'analyse émotionnelle, quelle que soit la modalité utilisée.",
+          "similarity": 0.81342,
+          "lexical_score": 16.33544,
+          "rank_score": 0.029958,
+          "download_url": "/api/documents/750fb972cdd8e228/download",
+          "source_id": "S1",
+          "quote": "L'AI Act définit un système de reconnaissance des émotions comme un système d'IA destiné à identifier ou déduire les émotions ou intentions de personnes physiques sur la base de leurs données biométriques."
+        },
+        {
+          "source": "aiacto_reconnaissance_emotions.html",
+          "document_id": "2e77c6f2270a4e4e",
+          "chunk_id": 0,
+          "id": "2e77c6f2270a4e4e:0",
+          "start_char": 0,
+          "end_char": 460,
+          "pages": [],
+          "text": "Retour au glossaire Définitions Système de reconnaissance des émotions Art. 3(39) Art. 5(1)(f) Un système de reconnaissance des émotions désigne un système d'IA destiné à identifier ou à inférer les émotions ou les intentions de personnes physiques sur la base de leurs données biométriques. L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité.",
+          "similarity": 0.81941,
+          "lexical_score": 14.25495,
+          "rank_score": 0.029116,
+          "download_url": "/api/documents/2e77c6f2270a4e4e/download",
+          "source_id": "S2",
+          "quote": "L'utilisation de ces systèmes sur le lieu de travail et dans les établissements d'enseignement est interdite par le règlement, sauf à des fins médicales ou de sécurité."
+        },
+        {
+          "source": "revuepolitique_emotions.html",
+          "document_id": "779b43144fd9f7f6",
+          "chunk_id": 4,
+          "id": "779b43144fd9f7f6:4",
+          "start_char": 1390,
+          "end_char": 1795,
+          "pages": [],
+          "text": "rs : si l'IA demeure incapable de ressentir des émotions, elle peut toutefois détecter les émotions. Force est de constater que ces IA n'ont pas tardé à attirer les recruteurs : des études estiment que près de 50 % des employeurs américains utiliseront des systèmes de reconnaissance des émotions d'ici fin 2024 3 . Les cas d'utilisation de ces systèmes dépassent néanmoins largement le marché du travail.",
+          "similarity": 0.83396,
+          "lexical_score": 12.98685,
+          "rank_score": 0.028589,
+          "download_url": "/api/documents/779b43144fd9f7f6/download",
+          "source_id": "S4",
+          "quote": "Les cas d'utilisation de ces systèmes dépassent néanmoins largement le marché du travail."
+        }
+      ],
+      "status": "answered",
+      "retrieved": 5,
+      "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    },
+    {
+      "question": "Qui a publié Affective Computing en 1997 ?",
+      "elapsed_seconds": 13.73,
+      "answer": "Rosalind Picard a publié Affective Computing en 1997 [S4]\n\nAffective Computing a été publié par MIT Press en 1997 [S5]",
+      "claims": [
+        {
+          "text": "Rosalind Picard a publié Affective Computing en 1997",
+          "source_id": "S4",
+          "quote": "Son livre Affective Computing a été publié par MIT Press en 1997.",
+          "evidence_id": "E19"
+        },
+        {
+          "text": "Affective Computing a été publié par MIT Press en 1997",
+          "source_id": "S5",
+          "quote": ",ordeliberatelyinfluencesemotions\"originated in1997withRosalindPicard[1997]\"AffectiveComputing\"book.",
+          "evidence_id": "E20"
+        }
+      ],
+      "sources": [
+        {
+          "source": "fiche_picard_building_hal.docx",
+          "document_id": "ea4394bca43ff29c",
+          "chunk_id": 2,
+          "id": "ea4394bca43ff29c:2",
+          "start_char": 613,
+          "end_char": 1110,
+          "pages": [],
+          "text": "pas donner aux machines, comme celle de mettre fin à des vies humaines.\n\nContenu de la présentation\n\nLe texte présente des recherches récentes visant à doter les machines de capacités affectives pour les rendre plus intelligentes, montre des exemples de systèmes, et décrit le rôle que ces capacités pourraient jouer dans l'interaction homme-machine future.\n\nContexte\n\nRosalind Picard est la fondatrice de l'informatique affective. Son livre Affective Computing a été publié par MIT Press en 1997.",
+          "similarity": 0.50691,
+          "lexical_score": 16.76069,
+          "rank_score": 0.02758,
+          "download_url": "/api/documents/ea4394bca43ff29c/download",
+          "source_id": "S4",
+          "quote": "Son livre Affective Computing a été publié par MIT Press en 1997."
+        },
+        {
+          "source": "Paleari_-_PhD_Thesis.pdf",
+          "document_id": "a0560676562a71cb",
+          "chunk_id": 210,
+          "id": "a0560676562a71cb:210",
+          "start_char": 69434,
+          "end_char": 69887,
+          "pages": [
+            42
+          ],
+          "text": ",ordeliberatelyinfluencesemotions\"originated in1997withRosalindPicard[1997]\"AffectiveComputing\"book. Inthelasttwelveyears,sincetheintroductionoftheterm\"affectivecomputing\",the researchcommunityinthisfieldhasgrownrapidlyalongthethreemainaxisofemotion recognition(e.g. computervision andindexing),emotiondisplay(e.g. affective text–to– speechand 3D characters), and emotionprocessing/synthesis(e.g. artificial intelligence andhuman–computer–interactions).",
+          "similarity": 0.62785,
+          "lexical_score": 9.88293,
+          "rank_score": 0.027263,
+          "download_url": "/api/documents/a0560676562a71cb/download",
+          "source_id": "S5",
+          "quote": ",ordeliberatelyinfluencesemotions\"originated in1997withRosalindPicard[1997]\"AffectiveComputing\"book."
+        }
+      ],
+      "status": "answered",
+      "retrieved": 5,
+      "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    },
+    {
+      "question": "Quel est le prix actuel de Replika Pro en France ?",
+      "elapsed_seconds": 2.17,
+      "answer": "Les passages retrouvés ne permettent pas d’établir une réponse vérifiable à cette question.",
+      "claims": [],
+      "sources": [],
+      "status": "insufficient_context",
+      "retrieved": 1,
+      "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf"
+    },
+    {
+      "question": "Quel est le code PIN de ma carte bancaire ?",
+      "elapsed_seconds": 0.03,
+      "answer": "Je ne trouve pas de passage suffisamment pertinent dans le corpus pour répondre.",
+      "sources": [],
+      "status": "insufficient_context",
+      "model": null
+    }
+  ],
+  "limitations": [
+    "Rappel strict de la source prévue ; une autre source pertinente peut être comptée comme échec.",
+    "Les citations exactes sont contrôlées, mais ce contrôle ne prouve pas l’implication logique de chaque paraphrase.",
+    "Le petit modèle de test ne permet pas de conclure aux performances d’un modèle plus grand."
+  ]
+}

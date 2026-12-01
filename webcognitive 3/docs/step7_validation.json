@@ -1,0 +1,25 @@
+{
+  "executed_at": "2026-11-02T12:31:31.005316+00:00",
+  "environment": "Linux CPU / Python 3.12.14",
+  "unit_integration_tests": "...........................                                              [100%]\n27 passed in 4.81s",
+  "artifact_integrity": {
+    "status": "passed",
+    "documents": 31,
+    "chunks": 7524,
+    "vector_shape": [
+      7524,
+      384
+    ],
+    "checks": [
+      "Empreintes des sources",
+      "Offsets des unités",
+      "Identifiants et offsets des segments",
+      "Extraits des questions",
+      "Alignement et dimensions des vecteurs",
+      "Valeurs finies et normes unitaires",
+      "Empreinte des vecteurs"
+    ]
+  },
+  "llm_executed": false,
+  "macos_executed": false
+}

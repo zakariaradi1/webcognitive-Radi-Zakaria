@@ -1,0 +1,2 @@
+Source : mail de Nasreddine Bouhaï du 12 octobre 2026, « ETAPE 8 / Finalisation, Documentation et Restitution ».
+Synthèse : recette globale de l’ingestion API à la recherche/RAG et à la dataviz ; exécution des questions de validation ; README professionnel ; manuel utilisateur et spécification technique Markdown ; nettoyage et engagement Git final.

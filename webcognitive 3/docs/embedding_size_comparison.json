@@ -1,0 +1,333 @@
+{
+  "sample_documents": 31,
+  "sample_characters": 36279,
+  "questions": 10,
+  "selection": "Premiers 1000 caractères par document et fenêtres autour des preuves de validation ; mêmes fenêtres pour chaque taille.",
+  "limitation": "Sous-corpus de validation contrôlé, enrichi en réponses : résultats exploratoires, pas une mesure indépendante de généralisation. Rappel de source, pas exactitude de réponse.",
+  "results": [
+    {
+      "size": 300,
+      "overlap": 60,
+      "chunks_in_sample": 182,
+      "source_recall_at_3": 0.7,
+      "checks": [
+        {
+          "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+          "expected_source": "notes_ai_act_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "glossaire_ia_emotions.txt",
+            "centre_inffo_ai_act.html",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf"
+          ]
+        },
+        {
+          "question": "Comment définit-on un système de reconnaissance des émotions ?",
+          "expected_source": "aiacto_reconnaissance_emotions.html",
+          "hit_top3": true,
+          "sources": [
+            "aiacto_reconnaissance_emotions.html",
+            "glossaire_ia_emotions.txt",
+            "reply_informatique_affective.html"
+          ]
+        },
+        {
+          "question": "Qui a fondé l’informatique affective et en quelle année ?",
+          "expected_source": "chronologie_ia_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "fiche_paleari_informatique_affective.docx",
+            "fiche_synthese_reconnaitre_simuler_encadrer.docx",
+            "glossaire_ia_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+          "expected_source": "glossaire_ia_emotions.txt",
+          "hit_top3": true,
+          "sources": [
+            "glossaire_ia_emotions.txt",
+            "notes_ai_act_emotions.txt",
+            "aiacto_reconnaissance_emotions.html"
+          ]
+        },
+        {
+          "question": "Quels risques les compagnons virtuels présentent-ils ?",
+          "expected_source": "risques_compagnons_virtuels.txt",
+          "hit_top3": true,
+          "sources": [
+            "risques_compagnons_virtuels.txt",
+            "ladn_replika.html",
+            "telquel_compagnons_ia.html"
+          ]
+        },
+        {
+          "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+          "expected_source": "ladn_replika.html",
+          "hit_top3": true,
+          "sources": [
+            "chronologie_ia_emotions.txt",
+            "ladn_replika.html",
+            "fiche_compagnons_virtuels_replika.docx"
+          ]
+        },
+        {
+          "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+          "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+          "hit_top3": true,
+          "sources": [
+            "fiche_cnpen_avis3_agents_conversationnels.docx",
+            "glossaire_ia_emotions.txt",
+            "chronologie_ia_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+          "expected_source": "TR-532.pdf",
+          "hit_top3": true,
+          "sources": [
+            "fiche_paleari_informatique_affective.docx",
+            "TR-532.pdf",
+            "reply_informatique_affective.html"
+          ]
+        },
+        {
+          "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": false,
+          "sources": [
+            "aiacto_reconnaissance_emotions.html",
+            "revuepolitique_emotions.html",
+            "notes_ai_act_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": true,
+          "sources": [
+            "pixie_ia_emotionnelle.html",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "size": 500,
+      "overlap": 100,
+      "chunks_in_sample": 110,
+      "source_recall_at_3": 0.6,
+      "checks": [
+        {
+          "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+          "expected_source": "notes_ai_act_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "glossaire_ia_emotions.txt",
+            "aiacto_reconnaissance_emotions.html",
+            "centre_inffo_ai_act.html"
+          ]
+        },
+        {
+          "question": "Comment définit-on un système de reconnaissance des émotions ?",
+          "expected_source": "aiacto_reconnaissance_emotions.html",
+          "hit_top3": true,
+          "sources": [
+            "aiacto_reconnaissance_emotions.html",
+            "reply_informatique_affective.html",
+            "reply_informatique_affective.html"
+          ]
+        },
+        {
+          "question": "Qui a fondé l’informatique affective et en quelle année ?",
+          "expected_source": "chronologie_ia_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "glossaire_ia_emotions.txt",
+            "fiche_paleari_informatique_affective.docx",
+            "glossaire_ia_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+          "expected_source": "glossaire_ia_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "fiche_ai_act_article5_emotions.docx",
+            "notes_ai_act_emotions.txt",
+            "aiacto_reconnaissance_emotions.html"
+          ]
+        },
+        {
+          "question": "Quels risques les compagnons virtuels présentent-ils ?",
+          "expected_source": "risques_compagnons_virtuels.txt",
+          "hit_top3": true,
+          "sources": [
+            "risques_compagnons_virtuels.txt",
+            "glossaire_ia_emotions.txt",
+            "ladn_replika.html"
+          ]
+        },
+        {
+          "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+          "expected_source": "ladn_replika.html",
+          "hit_top3": true,
+          "sources": [
+            "ladn_replika.html",
+            "chronologie_ia_emotions.txt",
+            "ladn_replika.html"
+          ]
+        },
+        {
+          "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+          "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+          "hit_top3": true,
+          "sources": [
+            "fiche_cnpen_avis3_agents_conversationnels.docx",
+            "glossaire_ia_emotions.txt",
+            "fiche_cnpen_avis3_agents_conversationnels.docx"
+          ]
+        },
+        {
+          "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+          "expected_source": "TR-532.pdf",
+          "hit_top3": true,
+          "sources": [
+            "TR-532.pdf",
+            "centre_inffo_ai_act.html",
+            "fiche_paleari_informatique_affective.docx"
+          ]
+        },
+        {
+          "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": false,
+          "sources": [
+            "fiche_ai_act_article5_emotions.docx",
+            "aiacto_reconnaissance_emotions.html",
+            "notes_ai_act_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": true,
+          "sources": [
+            "pixie_ia_emotionnelle.html",
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "OJ%3AL_202401689%3AFR%3ATXT.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "size": 800,
+      "overlap": 160,
+      "chunks_in_sample": 71,
+      "source_recall_at_3": 0.5,
+      "checks": [
+        {
+          "question": "Que dit l’AI Act sur la reconnaissance des émotions au travail ou à l’école ?",
+          "expected_source": "notes_ai_act_emotions.txt",
+          "hit_top3": true,
+          "sources": [
+            "centre_inffo_ai_act.html",
+            "notes_ai_act_emotions.txt",
+            "reply_informatique_affective.html"
+          ]
+        },
+        {
+          "question": "Comment définit-on un système de reconnaissance des émotions ?",
+          "expected_source": "aiacto_reconnaissance_emotions.html",
+          "hit_top3": false,
+          "sources": [
+            "reply_informatique_affective.html",
+            "glossaire_ia_emotions.txt",
+            "fiche_paleari_informatique_affective.docx"
+          ]
+        },
+        {
+          "question": "Qui a fondé l’informatique affective et en quelle année ?",
+          "expected_source": "chronologie_ia_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "fiche_paleari_informatique_affective.docx",
+            "fiche_synthese_reconnaitre_simuler_encadrer.docx",
+            "glossaire_ia_emotions.txt"
+          ]
+        },
+        {
+          "question": "Quels signaux peuvent être utilisés pour reconnaître des émotions ?",
+          "expected_source": "glossaire_ia_emotions.txt",
+          "hit_top3": false,
+          "sources": [
+            "reply_informatique_affective.html",
+            "fiche_ai_act_article5_emotions.docx",
+            "centre_inffo_ai_act.html"
+          ]
+        },
+        {
+          "question": "Quels risques les compagnons virtuels présentent-ils ?",
+          "expected_source": "risques_compagnons_virtuels.txt",
+          "hit_top3": true,
+          "sources": [
+            "fiche_compagnons_virtuels_replika.docx",
+            "risques_compagnons_virtuels.txt",
+            "telquel_compagnons_ia.html"
+          ]
+        },
+        {
+          "question": "Pourquoi l’autorité italienne a-t-elle agi contre Replika ?",
+          "expected_source": "ladn_replika.html",
+          "hit_top3": true,
+          "sources": [
+            "chronologie_ia_emotions.txt",
+            "fiche_compagnons_virtuels_replika.docx",
+            "ladn_replika.html"
+          ]
+        },
+        {
+          "question": "Quels enjeux éthiques posent les agents conversationnels ?",
+          "expected_source": "fiche_cnpen_avis3_agents_conversationnels.docx",
+          "hit_top3": true,
+          "sources": [
+            "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+            "glossaire_ia_emotions.txt",
+            "fiche_cnpen_avis3_agents_conversationnels.docx"
+          ]
+        },
+        {
+          "question": "Quel lien Building HAL établit-il entre informatique affective et émotions ?",
+          "expected_source": "TR-532.pdf",
+          "hit_top3": true,
+          "sources": [
+            "TR-532.pdf",
+            "fiche_paleari_informatique_affective.docx",
+            "centre_inffo_ai_act.html"
+          ]
+        },
+        {
+          "question": "Quelle est la définition de la reconnaissance des émotions dans l’article 3(39) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": false,
+          "sources": [
+            "notes_ai_act_emotions.txt",
+            "revuepolitique_emotions.html",
+            "fiche_paleari_informatique_affective.docx"
+          ]
+        },
+        {
+          "question": "Quelle interdiction et quelles exceptions figurent à l’article 5(1)(f) ?",
+          "expected_source": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+          "hit_top3": false,
+          "sources": [
+            "fiche_ai_act_article5_emotions.docx",
+            "centre_inffo_ai_act.html",
+            "notes_ai_act_emotions.txt"
+          ]
+        }
+      ]
+    }
+  ]
+}

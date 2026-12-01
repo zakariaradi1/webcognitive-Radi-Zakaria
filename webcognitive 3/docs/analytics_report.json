@@ -1,0 +1,1082 @@
+{
+  "filters": {
+    "source": null,
+    "format": null
+  },
+  "summary": {
+    "documents": 31,
+    "chunks": 7524,
+    "characters": 2485065,
+    "words": 355975
+  },
+  "formats": {
+    "pdf": 12,
+    "html": 9,
+    "txt": 4,
+    "docx": 6
+  },
+  "chunk_lengths": {
+    "unit": "characters",
+    "min": 131,
+    "max": 500,
+    "mean": 429.73,
+    "median": 449.0,
+    "bins": [
+      {
+        "lower": 0,
+        "upper_exclusive": 50,
+        "count": 0
+      },
+      {
+        "lower": 50,
+        "upper_exclusive": 100,
+        "count": 0
+      },
+      {
+        "lower": 100,
+        "upper_exclusive": 150,
+        "count": 3
+      },
+      {
+        "lower": 150,
+        "upper_exclusive": 200,
+        "count": 1
+      },
+      {
+        "lower": 200,
+        "upper_exclusive": 250,
+        "count": 1
+      },
+      {
+        "lower": 250,
+        "upper_exclusive": 300,
+        "count": 404
+      },
+      {
+        "lower": 300,
+        "upper_exclusive": 350,
+        "count": 729
+      },
+      {
+        "lower": 350,
+        "upper_exclusive": 400,
+        "count": 1061
+      },
+      {
+        "lower": 400,
+        "upper_exclusive": 450,
+        "count": 1582
+      },
+      {
+        "lower": 450,
+        "upper_exclusive": 500,
+        "count": 3639
+      },
+      {
+        "lower": 500,
+        "upper_exclusive": 550,
+        "count": 104
+      }
+    ]
+  },
+  "keywords": [
+    {
+      "label": "Reconnaissance des émotions",
+      "variants": [
+        "reconnaissance des emotions",
+        "reconnaissance emotionnelle",
+        "emotion recognition"
+      ],
+      "occurrences": 428,
+      "documents": 15
+    },
+    {
+      "label": "Informatique affective",
+      "variants": [
+        "informatique affective",
+        "affective computing"
+      ],
+      "occurrences": 179,
+      "documents": 12
+    },
+    {
+      "label": "Agents conversationnels",
+      "variants": [
+        "agent conversationnel",
+        "agents conversationnels",
+        "chatbot",
+        "chatbots"
+      ],
+      "occurrences": 1146,
+      "documents": 14
+    },
+    {
+      "label": "Compagnons virtuels",
+      "variants": [
+        "compagnon virtuel",
+        "compagnons virtuels",
+        "compagnon ia",
+        "compagnons ia",
+        "replika"
+      ],
+      "occurrences": 53,
+      "documents": 13
+    },
+    {
+      "label": "Données personnelles",
+      "variants": [
+        "donnees personnelles",
+        "donnees biometriques",
+        "personal data",
+        "biometric data",
+        "privacy"
+      ],
+      "occurrences": 99,
+      "documents": 15
+    },
+    {
+      "label": "Éthique",
+      "variants": [
+        "ethique",
+        "ethics",
+        "ethical"
+      ],
+      "occurrences": 184,
+      "documents": 13
+    },
+    {
+      "label": "Réglementation",
+      "variants": [
+        "ai act",
+        "reglement",
+        "regulation"
+      ],
+      "occurrences": 824,
+      "documents": 16
+    },
+    {
+      "label": "Manipulation et dépendance",
+      "variants": [
+        "manipulation",
+        "dependance",
+        "dependency",
+        "addiction"
+      ],
+      "occurrences": 93,
+      "documents": 14
+    }
+  ],
+  "by_document": [
+    {
+      "document_id": "b0ffeaf2566e8865",
+      "filename": "Avis n┬░3 agents conversationnels enjeux d'e╠üthique.pdf",
+      "format": "pdf",
+      "chunks": 588,
+      "characters": 185857,
+      "words": 28543,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 7,
+        "Agents conversationnels": 621,
+        "Compagnons virtuels": 1,
+        "Données personnelles": 17,
+        "Éthique": 97,
+        "Réglementation": 13,
+        "Manipulation et dépendance": 22
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.245,
+        "Agents conversationnels": 21.757,
+        "Compagnons virtuels": 0.035,
+        "Données personnelles": 0.596,
+        "Éthique": 3.398,
+        "Réglementation": 0.455,
+        "Manipulation et dépendance": 0.771
+      },
+      "download_url": "/api/documents/b0ffeaf2566e8865/download"
+    },
+    {
+      "document_id": "55856767e57b25fc",
+      "filename": "CNPEN_avis7_06_09_2023_web-rs2.pdf",
+      "format": "pdf",
+      "chunks": 279,
+      "characters": 91901,
+      "words": 14442,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 12,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 4,
+        "Éthique": 54,
+        "Réglementation": 17,
+        "Manipulation et dépendance": 7
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.831,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.277,
+        "Éthique": 3.739,
+        "Réglementation": 1.177,
+        "Manipulation et dépendance": 0.485
+      },
+      "download_url": "/api/documents/55856767e57b25fc/download"
+    },
+    {
+      "document_id": "c51f87b9ca120c1a",
+      "filename": "OJ%3AL_202401689%3AFR%3ATXT.pdf",
+      "format": "pdf",
+      "chunks": 2019,
+      "characters": 669713,
+      "words": 111778,
+      "keywords": {
+        "Reconnaissance des émotions": 6,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 41,
+        "Éthique": 8,
+        "Réglementation": 751,
+        "Manipulation et dépendance": 7
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.054,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.367,
+        "Éthique": 0.072,
+        "Réglementation": 6.719,
+        "Manipulation et dépendance": 0.063
+      },
+      "download_url": "/api/documents/c51f87b9ca120c1a/download"
+    },
+    {
+      "document_id": "a0560676562a71cb",
+      "filename": "Paleari_-_PhD_Thesis.pdf",
+      "format": "pdf",
+      "chunks": 1491,
+      "characters": 494390,
+      "words": 54018,
+      "keywords": {
+        "Reconnaissance des émotions": 46,
+        "Informatique affective": 37,
+        "Agents conversationnels": 1,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.852,
+        "Informatique affective": 0.685,
+        "Agents conversationnels": 0.019,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/a0560676562a71cb/download"
+    },
+    {
+      "document_id": "4657d5a9f75f36cb",
+      "filename": "TR-532.pdf",
+      "format": "pdf",
+      "chunks": 81,
+      "characters": 25141,
+      "words": 4075,
+      "keywords": {
+        "Reconnaissance des émotions": 2,
+        "Informatique affective": 9,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 2,
+        "Éthique": 2,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.491,
+        "Informatique affective": 2.209,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.491,
+        "Éthique": 0.491,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/4657d5a9f75f36cb/download"
+    },
+    {
+      "document_id": "2e77c6f2270a4e4e",
+      "filename": "aiacto_reconnaissance_emotions.html",
+      "format": "html",
+      "chunks": 4,
+      "characters": 1237,
+      "words": 194,
+      "keywords": {
+        "Reconnaissance des émotions": 3,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 2,
+        "Éthique": 0,
+        "Réglementation": 4,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 15.464,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 10.309,
+        "Éthique": 0.0,
+        "Réglementation": 20.619,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/2e77c6f2270a4e4e/download"
+    },
+    {
+      "document_id": "8ae2fd77a00518d4",
+      "filename": "arxiv_2203.06935.pdf",
+      "format": "pdf",
+      "chunks": 736,
+      "characters": 251252,
+      "words": 39897,
+      "keywords": {
+        "Reconnaissance des émotions": 267,
+        "Informatique affective": 66,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 6
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 6.692,
+        "Informatique affective": 1.654,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.15
+      },
+      "download_url": "/api/documents/8ae2fd77a00518d4/download"
+    },
+    {
+      "document_id": "d9ceeb473270814b",
+      "filename": "arxiv_2408.15777.pdf",
+      "format": "pdf",
+      "chunks": 383,
+      "characters": 127112,
+      "words": 18239,
+      "keywords": {
+        "Reconnaissance des émotions": 7,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 2,
+        "Éthique": 7,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.384,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.11,
+        "Éthique": 0.384,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/d9ceeb473270814b/download"
+    },
+    {
+      "document_id": "858099bef64988e9",
+      "filename": "arxiv_2409.07388.pdf",
+      "format": "pdf",
+      "chunks": 440,
+      "characters": 146770,
+      "words": 20142,
+      "keywords": {
+        "Reconnaissance des émotions": 72,
+        "Informatique affective": 35,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 5
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 3.575,
+        "Informatique affective": 1.738,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.248
+      },
+      "download_url": "/api/documents/858099bef64988e9/download"
+    },
+    {
+      "document_id": "c26e783264416b90",
+      "filename": "arxiv_2503.17473.pdf",
+      "format": "pdf",
+      "chunks": 477,
+      "characters": 157378,
+      "words": 23561,
+      "keywords": {
+        "Reconnaissance des émotions": 1,
+        "Informatique affective": 0,
+        "Agents conversationnels": 103,
+        "Compagnons virtuels": 3,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 28
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.042,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 4.372,
+        "Compagnons virtuels": 0.127,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 1.188
+      },
+      "download_url": "/api/documents/c26e783264416b90/download"
+    },
+    {
+      "document_id": "3a97d3301d2986a5",
+      "filename": "arxiv_2506.12605.pdf",
+      "format": "pdf",
+      "chunks": 437,
+      "characters": 140308,
+      "words": 20323,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 347,
+        "Compagnons virtuels": 2,
+        "Données personnelles": 6,
+        "Éthique": 5,
+        "Réglementation": 2,
+        "Manipulation et dépendance": 8
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 17.074,
+        "Compagnons virtuels": 0.098,
+        "Données personnelles": 0.295,
+        "Éthique": 0.246,
+        "Réglementation": 0.098,
+        "Manipulation et dépendance": 0.394
+      },
+      "download_url": "/api/documents/3a97d3301d2986a5/download"
+    },
+    {
+      "document_id": "df741f2221d00326",
+      "filename": "arxiv_2601.12181.pdf",
+      "format": "pdf",
+      "chunks": 319,
+      "characters": 104594,
+      "words": 6782,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 12,
+        "Compagnons virtuels": 3,
+        "Données personnelles": 4,
+        "Éthique": 1,
+        "Réglementation": 2,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 1.769,
+        "Compagnons virtuels": 0.442,
+        "Données personnelles": 0.59,
+        "Éthique": 0.147,
+        "Réglementation": 0.295,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/df741f2221d00326/download"
+    },
+    {
+      "document_id": "d9988c793ca55ae7",
+      "filename": "arxiv_2606.04150.pdf",
+      "format": "pdf",
+      "chunks": 85,
+      "characters": 28216,
+      "words": 4329,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 19,
+        "Compagnons virtuels": 1,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 4,
+        "Manipulation et dépendance": 2
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 4.389,
+        "Compagnons virtuels": 0.231,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.924,
+        "Manipulation et dépendance": 0.462
+      },
+      "download_url": "/api/documents/d9988c793ca55ae7/download"
+    },
+    {
+      "document_id": "7ba7a41668effde2",
+      "filename": "centre_inffo_ai_act.html",
+      "format": "html",
+      "chunks": 12,
+      "characters": 4122,
+      "words": 674,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 1,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 1.484,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/7ba7a41668effde2/download"
+    },
+    {
+      "document_id": "385c9cf21e69d2df",
+      "filename": "chronologie_ia_emotions.txt",
+      "format": "txt",
+      "chunks": 4,
+      "characters": 1385,
+      "words": 213,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 2,
+        "Agents conversationnels": 2,
+        "Compagnons virtuels": 3,
+        "Données personnelles": 0,
+        "Éthique": 2,
+        "Réglementation": 3,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 9.39,
+        "Agents conversationnels": 9.39,
+        "Compagnons virtuels": 14.085,
+        "Données personnelles": 0.0,
+        "Éthique": 9.39,
+        "Réglementation": 14.085,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/385c9cf21e69d2df/download"
+    },
+    {
+      "document_id": "7811c29ba2bbd4f7",
+      "filename": "cnil_agents_conversationnels.html",
+      "format": "html",
+      "chunks": 19,
+      "characters": 5466,
+      "words": 874,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 14,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 3,
+        "Éthique": 1,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 16.018,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 3.432,
+        "Éthique": 1.144,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/7811c29ba2bbd4f7/download"
+    },
+    {
+      "document_id": "330e7090bba62963",
+      "filename": "fiche_ai_act_article5_emotions.docx",
+      "format": "docx",
+      "chunks": 6,
+      "characters": 2055,
+      "words": 332,
+      "keywords": {
+        "Reconnaissance des émotions": 2,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 3,
+        "Éthique": 0,
+        "Réglementation": 2,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 6.024,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 9.036,
+        "Éthique": 0.0,
+        "Réglementation": 6.024,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/330e7090bba62963/download"
+    },
+    {
+      "document_id": "42ea74ef3f4babd7",
+      "filename": "fiche_cnpen_avis3_agents_conversationnels.docx",
+      "format": "docx",
+      "chunks": 5,
+      "characters": 1739,
+      "words": 276,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 5,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 3,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 1
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 18.116,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 10.87,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 3.623
+      },
+      "download_url": "/api/documents/42ea74ef3f4babd7/download"
+    },
+    {
+      "document_id": "c59bc5f939a327b9",
+      "filename": "fiche_compagnons_virtuels_replika.docx",
+      "format": "docx",
+      "chunks": 6,
+      "characters": 1810,
+      "words": 273,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 6,
+        "Données personnelles": 0,
+        "Éthique": 1,
+        "Réglementation": 1,
+        "Manipulation et dépendance": 1
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 21.978,
+        "Données personnelles": 0.0,
+        "Éthique": 3.663,
+        "Réglementation": 3.663,
+        "Manipulation et dépendance": 3.663
+      },
+      "download_url": "/api/documents/c59bc5f939a327b9/download"
+    },
+    {
+      "document_id": "2498a2734178dd4a",
+      "filename": "fiche_paleari_informatique_affective.docx",
+      "format": "docx",
+      "chunks": 5,
+      "characters": 1630,
+      "words": 244,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 3,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 12.295,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/2498a2734178dd4a/download"
+    },
+    {
+      "document_id": "ea4394bca43ff29c",
+      "filename": "fiche_picard_building_hal.docx",
+      "format": "docx",
+      "chunks": 4,
+      "characters": 1406,
+      "words": 220,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 2,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 1,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 9.091,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 4.545,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/ea4394bca43ff29c/download"
+    },
+    {
+      "document_id": "fb642c87484a90ec",
+      "filename": "fiche_synthese_reconnaitre_simuler_encadrer.docx",
+      "format": "docx",
+      "chunks": 5,
+      "characters": 1811,
+      "words": 280,
+      "keywords": {
+        "Reconnaissance des émotions": 1,
+        "Informatique affective": 1,
+        "Agents conversationnels": 1,
+        "Compagnons virtuels": 2,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 2,
+        "Manipulation et dépendance": 2
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 3.571,
+        "Informatique affective": 3.571,
+        "Agents conversationnels": 3.571,
+        "Compagnons virtuels": 7.143,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 7.143,
+        "Manipulation et dépendance": 7.143
+      },
+      "download_url": "/api/documents/fb642c87484a90ec/download"
+    },
+    {
+      "document_id": "e86eaad9f673a8ac",
+      "filename": "glossaire_ia_emotions.txt",
+      "format": "txt",
+      "chunks": 8,
+      "characters": 2542,
+      "words": 395,
+      "keywords": {
+        "Reconnaissance des émotions": 3,
+        "Informatique affective": 3,
+        "Agents conversationnels": 4,
+        "Compagnons virtuels": 3,
+        "Données personnelles": 3,
+        "Éthique": 2,
+        "Réglementation": 3,
+        "Manipulation et dépendance": 1
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 7.595,
+        "Informatique affective": 7.595,
+        "Agents conversationnels": 10.127,
+        "Compagnons virtuels": 7.595,
+        "Données personnelles": 7.595,
+        "Éthique": 5.063,
+        "Réglementation": 7.595,
+        "Manipulation et dépendance": 2.532
+      },
+      "download_url": "/api/documents/e86eaad9f673a8ac/download"
+    },
+    {
+      "document_id": "9a862e1e68ab8e69",
+      "filename": "ladn_replika.html",
+      "format": "html",
+      "chunks": 19,
+      "characters": 6177,
+      "words": 1042,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 2,
+        "Compagnons virtuels": 14,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 1.919,
+        "Compagnons virtuels": 13.436,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/9a862e1e68ab8e69/download"
+    },
+    {
+      "document_id": "1a92e7619f1f726f",
+      "filename": "letemps_saint_valentin_ia.html",
+      "format": "html",
+      "chunks": 11,
+      "characters": 3467,
+      "words": 564,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 3,
+        "Compagnons virtuels": 3,
+        "Données personnelles": 3,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 1
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 5.319,
+        "Compagnons virtuels": 5.319,
+        "Données personnelles": 5.319,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 1.773
+      },
+      "download_url": "/api/documents/1a92e7619f1f726f/download"
+    },
+    {
+      "document_id": "e343cae8b52cbbb1",
+      "filename": "notes_ai_act_emotions.txt",
+      "format": "txt",
+      "chunks": 5,
+      "characters": 1658,
+      "words": 259,
+      "keywords": {
+        "Reconnaissance des émotions": 1,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 1,
+        "Éthique": 0,
+        "Réglementation": 2,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 3.861,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 3.861,
+        "Éthique": 0.0,
+        "Réglementation": 7.722,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/e343cae8b52cbbb1/download"
+    },
+    {
+      "document_id": "750fb972cdd8e228",
+      "filename": "pixie_ia_emotionnelle.html",
+      "format": "html",
+      "chunks": 26,
+      "characters": 9327,
+      "words": 1387,
+      "keywords": {
+        "Reconnaissance des émotions": 12,
+        "Informatique affective": 2,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 7,
+        "Éthique": 0,
+        "Réglementation": 13,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 8.652,
+        "Informatique affective": 1.442,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 5.047,
+        "Éthique": 0.0,
+        "Réglementation": 9.373,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/750fb972cdd8e228/download"
+    },
+    {
+      "document_id": "9970159f4961ef2a",
+      "filename": "reply_informatique_affective.html",
+      "format": "html",
+      "chunks": 14,
+      "characters": 4387,
+      "words": 659,
+      "keywords": {
+        "Reconnaissance des émotions": 1,
+        "Informatique affective": 12,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 1.517,
+        "Informatique affective": 18.209,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/9970159f4961ef2a/download"
+    },
+    {
+      "document_id": "779b43144fd9f7f6",
+      "filename": "revuepolitique_emotions.html",
+      "format": "html",
+      "chunks": 20,
+      "characters": 6537,
+      "words": 1058,
+      "keywords": {
+        "Reconnaissance des émotions": 4,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 0,
+        "Données personnelles": 1,
+        "Éthique": 0,
+        "Réglementation": 4,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 3.781,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 0.0,
+        "Données personnelles": 0.945,
+        "Éthique": 0.0,
+        "Réglementation": 3.781,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/779b43144fd9f7f6/download"
+    },
+    {
+      "document_id": "025a8b1d4d5194ca",
+      "filename": "risques_compagnons_virtuels.txt",
+      "format": "txt",
+      "chunks": 5,
+      "characters": 1656,
+      "words": 255,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 4,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 2
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 15.686,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 7.843
+      },
+      "download_url": "/api/documents/025a8b1d4d5194ca/download"
+    },
+    {
+      "document_id": "743baac088356044",
+      "filename": "telquel_compagnons_ia.html",
+      "format": "html",
+      "chunks": 11,
+      "characters": 4021,
+      "words": 647,
+      "keywords": {
+        "Reconnaissance des émotions": 0,
+        "Informatique affective": 0,
+        "Agents conversationnels": 0,
+        "Compagnons virtuels": 8,
+        "Données personnelles": 0,
+        "Éthique": 0,
+        "Réglementation": 0,
+        "Manipulation et dépendance": 0
+      },
+      "per_1000_words": {
+        "Reconnaissance des émotions": 0.0,
+        "Informatique affective": 0.0,
+        "Agents conversationnels": 0.0,
+        "Compagnons virtuels": 12.365,
+        "Données personnelles": 0.0,
+        "Éthique": 0.0,
+        "Réglementation": 0.0,
+        "Manipulation et dépendance": 0.0
+      },
+      "download_url": "/api/documents/743baac088356044/download"
+    }
+  ],
+  "index": {},
+  "methodology": {
+    "text_basis": "textes nettoyés ; chevauchements des segments exclus des fréquences",
+    "normalization": "minuscules, accents et ponctuation normalisés ; mots entiers ; variantes FR/EN explicites",
+    "fallback_documents": [],
+    "limitations": [
+      "Les fréquences sont lexicales et ne constituent pas une classification sémantique.",
+      "La présence d’un terme ne prouve ni une opinion ni la fiabilité du document.",
+      "Les documents peuvent reprendre une même source ; le corpus n’est pas un échantillon représentatif.",
+      "Les défauts du parsing et les passages non extraits peuvent affecter les comptes."
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "executed_at": "2026-11-09T01:22:58.686546+00:00",
+  "status": "passed",
+  "environment": {
+    "platform": "linux",
+    "python": "3.12.14"
+  },
+  "commands": {
+    "automated_tests": {
+      "returncode": 0,
+      "stdout": "...........................                                              [100%]\n27 passed in 2.62s\n",
+      "stderr": ""
+    },
+    "artifact_integrity": {
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"documents\": 31,\n  \"chunks\": 7524,\n  \"vector_shape\": [\n    7524,\n    384\n  ],\n  \"checks\": [\n    \"Empreintes des sources\",\n    \"Offsets des unités\",\n    \"Identifiants et offsets des segments\",\n    \"Extraits des questions\",\n    \"Alignement et dimensions des vecteurs\",\n    \"Valeurs finies et normes unitaires\",\n    \"Empreinte des vecteurs\"\n  ]\n}\n",
+      "stderr": ""
+    }
+  },
+  "checks": {
+    "indexation_api": {
+      "collection": "corpus_413b6a20b3eac749de9b31b1",
+      "fingerprint": "413b6a20b3eac749de9b31b1734e215c253909018a97248cdb3bf2c906635146",
+      "chunks": 7524,
+      "documents": 31,
+      "indexed_at": "2026-11-09T01:22:55.693923+00:00",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "dimensions": 384,
+      "reused": true
+    },
+    "/": 200,
+    "/docs": 200,
+    "/openapi.json": 200,
+    "/api/stats": 200,
+    "/api/documents": 200,
+    "/api/analytics": 200,
+    "/assets/app.js": 200,
+    "/assets/analytics.js": 200,
+    "/assets/plotly.min.js": 200,
+    "analytics_consistent_with_index": true,
+    "index_reopened": {
+      "collection": "corpus_413b6a20b3eac749de9b31b1",
+      "fingerprint": "413b6a20b3eac749de9b31b1734e215c253909018a97248cdb3bf2c906635146",
+      "chunks": 7524,
+      "documents": 31,
+      "indexed_at": "2026-11-09T01:22:58.681296+00:00",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "dimensions": 384,
+      "reused": true
+    }
+  },
+  "llm_executed": false,
+  "query_embedding_executed": false,
+  "rebuild_full_corpus_executed": false,
+  "limitations": [
+    "La reconstruction complète est couverte par des tests à encodeur contrôlé.",
+    "Les tests réels de recherche et RAG archivés datent du 12 octobre 2026.",
+    "Relancer validate_project.py --rag sur la machine équipée des modèles pour la recette réelle des dix questions.",
+    "La précision des réponses nécessite une revue humaine : elle n’est pas déduite des tests unitaires."
+  ]
+}
